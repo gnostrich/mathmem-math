@@ -252,9 +252,9 @@ def _infer_theory_and_section(thm_name: str, explicit_theory: str = "") -> Tuple
     for t in SELF_ALGEBRA_THEORIES:
         if raw == t or thm_name.startswith(f"gat_{t}_"):
             return t, "SelfAlgebra"
-    if raw.startswith("OAI_") or raw == "GitHub_openai_math" or raw.startswith("Mathlib_") or raw.startswith("submit"):
+    if raw.startswith(("OAI_", "FW_OAI_", "Mathlib_", "submit")) or raw == "GitHub_openai_math":
         return raw, "ExternalMath"
-    if any(thm_name.startswith(f"gat_{p}") for p in ("OAI_", "GitHub_openai_math", "Mathlib_", "submit")):
+    if any(thm_name.startswith(f"gat_{p}") for p in ("OAI_", "FW_OAI_", "GitHub_openai_math", "Mathlib_", "submit")):
         for p in ("GitHub_openai_math",):
             if thm_name.startswith(f"gat_{p}_"):
                 return p, "ExternalMath"

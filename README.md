@@ -10,6 +10,7 @@ Rather than dumping all 17,629 verified lemmas from MathMem's internal search li
 - See [`lean/README.md`](lean/README.md) and [`lean/catalog.json`](lean/catalog.json) for standalone verification instructions and machine-readable metadata.
 - See [`history.md`](history.md) for release history across discovery waves.
 - Live discovery map, benchmarks, and public problem submission live at [MathMem Live](https://rohanb1995--mathmem-live-feed-web.us-east.modal.run/).
+- Public interactive research DAG mirror (with attached `.lean` artifacts for independent reproduction/challenge) lives on [Paradigma Flywheel](https://flywheel.paradigma.inc/node/b10635b7-50f4-4fb3-a25d-2592009be1fd).
 
 ## Priority families
 
