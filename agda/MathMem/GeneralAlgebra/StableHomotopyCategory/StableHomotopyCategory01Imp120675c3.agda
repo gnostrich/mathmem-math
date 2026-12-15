@@ -1,0 +1,45 @@
+{-# OPTIONS --cubical --safe #-}
+module MathMem.GeneralAlgebra.StableHomotopyCategory.StableHomotopyCategory01Imp120675c3 where
+
+open import MathMem.Prelude
+
+module _
+  (S-Ob : (Type lzero))
+  (S-Hom : ((x0 : S-Ob) → ((x1 : S-Ob) → (Type lzero))))
+  (op-id : ((x0 : S-Ob) → (S-Hom x0 x0)))
+  (op-compose : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : S-Ob) → ((x3 : (S-Hom x0 x1)) → ((x4 : (S-Hom x1 x2)) → (S-Hom x0 x2)))))))
+  (op-susp : ((x0 : S-Ob) → S-Ob))
+  (op-loop : ((x0 : S-Ob) → S-Ob))
+  (op-Ssusp : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : (S-Hom x0 x1)) → (S-Hom (op-susp x0) (op-susp x1))))))
+  (op-Sloop : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : (S-Hom x0 x1)) → (S-Hom (op-loop x0) (op-loop x1))))))
+  (op-sphere : S-Ob)
+  (op-smash : ((x0 : S-Ob) → ((x1 : S-Ob) → S-Ob)))
+  (op-tensorf : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : S-Ob) → ((x3 : S-Ob) → ((x4 : (S-Hom x0 x1)) → ((x5 : (S-Hom x2 x3)) → (S-Hom (op-smash x0 x2) (op-smash x1 x3)))))))))
+  (op-lunit : ((x0 : S-Ob) → (S-Hom (op-smash op-sphere x0) x0)))
+  (op-linv : ((x0 : S-Ob) → (S-Hom x0 (op-smash op-sphere x0))))
+  (op-runit : ((x0 : S-Ob) → (S-Hom (op-smash x0 op-sphere) x0)))
+  (op-runinv : ((x0 : S-Ob) → (S-Hom x0 (op-smash x0 op-sphere))))
+  (op-ls : ((x0 : S-Ob) → (S-Hom x0 (op-loop (op-susp x0)))))
+  (op-ls-inv : ((x0 : S-Ob) → (S-Hom (op-loop (op-susp x0)) x0)))
+  (op-sl : ((x0 : S-Ob) → (S-Hom x0 (op-susp (op-loop x0)))))
+  (op-sl-inv : ((x0 : S-Ob) → (S-Hom (op-susp (op-loop x0)) x0)))
+  (op-swap : ((x0 : S-Ob) → ((x1 : S-Ob) → (S-Hom (op-smash x0 x1) (op-smash x1 x0)))))
+  (law-2 : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : S-Ob) → ((x3 : S-Ob) → ((x4 : (S-Hom x0 x1)) → ((x5 : (S-Hom x1 x2)) → ((x6 : (S-Hom x2 x3)) → ((op-compose x0 x2 x3 (op-compose x0 x1 x2 x4 x5) x6) ≡ (op-compose x0 x1 x3 x4 (op-compose x1 x2 x3 x5 x6)))))))))))
+  (law-3 : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : S-Ob) → ((x3 : (S-Hom x0 x1)) → ((x4 : (S-Hom x1 x2)) → ((op-Ssusp x0 x2 (op-compose x0 x1 x2 x3 x4)) ≡ (op-compose (op-susp x0) (op-susp x1) (op-susp x2) (op-Ssusp x0 x1 x3) (op-Ssusp x1 x2 x4)))))))))
+  (law-5 : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : S-Ob) → ((x3 : (S-Hom x0 x1)) → ((x4 : (S-Hom x1 x2)) → ((op-Sloop x0 x2 (op-compose x0 x1 x2 x3 x4)) ≡ (op-compose (op-loop x0) (op-loop x1) (op-loop x2) (op-Sloop x0 x1 x3) (op-Sloop x1 x2 x4)))))))))
+  (law-7 : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : S-Ob) → ((x3 : S-Ob) → ((x4 : S-Ob) → ((x5 : S-Ob) → ((x6 : (S-Hom x0 x1)) → ((x7 : (S-Hom x1 x2)) → ((x8 : (S-Hom x3 x4)) → ((x9 : (S-Hom x4 x5)) → ((op-tensorf x0 x2 x3 x5 (op-compose x0 x1 x2 x6 x7) (op-compose x3 x4 x5 x8 x9)) ≡ (op-compose (op-smash x0 x3) (op-smash x1 x4) (op-smash x2 x5) (op-tensorf x0 x1 x3 x4 x6 x8) (op-tensorf x1 x2 x4 x5 x7 x9))))))))))))))
+  where
+  inv-MathMem-stable-homotopy-catego-0 : (x : S-Ob) → S-Ob
+  inv-MathMem-stable-homotopy-catego-0 x = (op-susp (op-loop x))
+  gat-MathMem-stable-homotopy-catego-n2-0-9403 : ((x0 : S-Ob) → ((x1 : ((op-loop x0) ≡ x0)) → ((op-loop (op-loop (op-susp (op-loop (op-loop (op-loop (op-loop (op-loop x0)))))))) ≡ (op-loop (op-loop (op-susp (op-loop (op-loop (op-loop (op-loop (op-loop (op-loop x0))))))))))))
+  gat-MathMem-stable-homotopy-catego-n2-0-9403 = (λ x0 → (λ x1 → (cong op-loop (cong op-loop (cong op-susp (cong op-loop (cong op-loop (cong op-loop (cong op-loop (cong op-loop (sym x1)))))))))))
+  gat-MathMem-stable-homotopy-catego-n2-1-7102 : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : ((op-smash x0 x1) ≡ (op-smash x1 x0))) → ((x3 : S-Ob) → ((x4 : S-Ob) → ((op-smash x4 (op-loop (op-smash x3 (op-smash x1 x0)))) ≡ (op-smash x4 (op-loop (op-smash x3 (op-smash x0 x1))))))))))
+  gat-MathMem-stable-homotopy-catego-n2-1-7102 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (λ x4 → (cong (op-smash x4) (cong op-loop (cong (op-smash x3) (sym x2)))))))))
+  gat-MathMem-stable-homotopy-catego-n2-1-9302 : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : ((op-smash x0 x1) ≡ (op-smash x1 x0))) → ((x3 : S-Ob) → ((x4 : S-Ob) → ((op-smash x4 (op-loop (op-smash x3 (op-smash x1 x0)))) ≡ (op-smash x4 (op-loop (op-smash x3 (op-smash x0 x1))))))))))
+  gat-MathMem-stable-homotopy-catego-n2-1-9302 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (λ x4 → (gat-MathMem-stable-homotopy-catego-n2-1-7102 x0 x1 x2 x3 x4))))))
+  xfer-MathMem-stable-homotopy-catego-aa68fd91 : ((x0 : S-Ob) → ((x1 : ((op-loop x0) ≡ x0)) → ((op-loop (op-susp (op-loop (op-loop (op-loop (op-loop (op-loop (op-loop x0)))))))) ≡ (op-loop (op-susp (op-loop (op-loop (op-loop (op-loop (op-loop x0))))))))))
+  xfer-MathMem-stable-homotopy-catego-aa68fd91 = (λ x0 → (λ x1 → (cong op-loop (cong op-susp (cong op-loop (cong op-loop (cong op-loop (cong op-loop (cong op-loop x1)))))))))
+  xfer-MathMem-stable-homotopy-catego-dd6b76cf : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : ((op-smash x0 x1) ≡ (op-smash x1 x0))) → ((x3 : S-Ob) → ((op-smash x3 (op-smash x1 x0)) ≡ (op-smash x3 (op-smash x0 x1)))))))
+  xfer-MathMem-stable-homotopy-catego-dd6b76cf = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (cong (op-smash x3) (sym x2))))))
+  gat-MathMem-stable-homotopy-catego-n2-0-9501 : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : ((op-smash x0 x1) ≡ (op-smash x1 x0))) → ((x3 : S-Ob) → ((x4 : S-Ob) → ((op-susp (op-smash x4 (op-loop (op-smash x3 (op-smash x0 x1))))) ≡ (op-susp (op-smash x4 (op-loop (op-smash x3 (op-smash x1 x0)))))))))))
+  gat-MathMem-stable-homotopy-catego-n2-0-9501 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (λ x4 → (cong op-susp (gat-MathMem-stable-homotopy-catego-n2-1-7102 x1 x0 (sym x2) x3 x4)))))))

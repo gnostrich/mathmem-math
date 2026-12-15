@@ -30,6 +30,29 @@ for f in "${FILES[@]}"; do
     FAIL=$((FAIL + 1))
   fi
 done
-
 echo "Verified $PASS / ${#FILES[@]} standalone Lean 4 files ($FAIL failures, 0 sorry)."
 [[ $FAIL -eq 0 ]]
+
+AGDA_BIN="${AGDA_BIN:-$(command -v agda || true)}"
+if [[ -n "$AGDA_BIN" && -d agda/MathMem ]]; then
+  echo "Using $($AGDA_BIN --version)"
+  mapfile -t AFILES < <(find agda/MathMem -type f -name '*.agda' ! -name 'Prelude.agda' | sort)
+  if grep -rnE '\bpostulate\b|\{!' agda/MathMem; then
+    echo "ERROR: Found postulate or hole in exported Cubical Agda files." >&2
+    exit 1
+  fi
+  APASS=0
+  AFAIL=0
+  for f in "${AFILES[@]}"; do
+    if "$AGDA_BIN" --cubical --safe -i agda "$f" >/dev/null 2>&1; then
+      APASS=$((APASS + 1))
+    else
+      echo "AGDA FAIL: $f" >&2
+      "$AGDA_BIN" --cubical --safe -i agda "$f" || true
+      AFAIL=$((AFAIL + 1))
+    fi
+  done
+  find agda -name '*.agdai' -delete
+  echo "Verified $APASS / ${#AFILES[@]} standalone Cubical Agda (--cubical --safe) files ($AFAIL failures)."
+  [[ $AFAIL -eq 0 ]]
+fi

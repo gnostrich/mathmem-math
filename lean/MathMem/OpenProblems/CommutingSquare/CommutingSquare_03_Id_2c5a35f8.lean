@@ -1,11 +1,11 @@
 /-
   MathMem Formal Archive — OpenProblems / CommutingSquare
-  Theorem:      gat_CommutingSquare_n2_1_9302
+  Theorem:      gat_CommutingSquare_n8_1_10372
   Properties:   equational identity
   Operators:    eA, eC, eD, mul, one (5 distinct)
-  Proof depth:  9 inlined steps (9 direct, 0 lemma hop(s))
+  Proof depth:  13 inlined steps (13 direct, 0 lemma hop(s))
   Verifier:     Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release) (standalone, complete kernel proof)
-  Source wave:  Wave 23
+  Source wave:  Wave 33
 -/
 axiom S_Alg : Type
 axiom op_one : S_Alg
@@ -42,5 +42,5 @@ theorem gat_CommutingSquare_n7_1_7104 : (∀ (x0 : S_Alg), (@Eq S_Alg (op_eD (op
 theorem gat_CommutingSquare_n6_0_7103 : (∀ (x0 : S_Alg), (∀ (x1 : S_Alg), (@Eq S_Alg (op_eC (op_mul x1 (op_eD (op_eD (op_eA x0))))) (op_eC (op_mul x1 (op_eD (op_eC x0))))))) := (fun (x0 : S_Alg) => (fun (x1 : S_Alg) => (@congrArg S_Alg S_Alg (op_mul x1 (op_eD (op_eD (op_eA x0)))) (op_mul x1 (op_eD (op_eC x0))) op_eC (@congrArg S_Alg S_Alg (op_eD (op_eD (op_eA x0))) (op_eD (op_eC x0)) (op_mul x1) (@congrArg S_Alg S_Alg (op_eD (op_eA x0)) (op_eC x0) op_eD (law_1 x0))))))
 @[reducible] noncomputable def inv_CommutingSquare_0 (x : S_Alg) : S_Alg := op_eA (op_eD x)
 
-theorem gat_CommutingSquare_n2_1_9302 : (∀ (x0 : S_Alg), (∀ (x1 : S_Alg), (∀ (x2 : S_Alg), (∀ (x3 : S_Alg), (@Eq S_Alg (op_eC (op_mul (op_eA op_one) (op_eA (op_mul (op_mul x0 x1) x2)))) (op_eA (op_eD (op_eA (op_mul (op_eA op_one) (op_mul (op_mul x0 x1) x2)))))))))) :=
-  (fun (x0 : S_Alg) => (fun (x1 : S_Alg) => (fun (x2 : S_Alg) => (fun (x3 : S_Alg) => (@Eq.symm S_Alg (op_eA (op_eD (op_eA (op_mul (op_eA op_one) (op_mul (op_mul x0 x1) x2))))) (op_eC (op_mul (op_eA op_one) (op_eA (op_mul (op_mul x0 x1) x2)))) (@Eq.trans S_Alg (op_eA (op_eD (op_eA (op_mul (op_eA op_one) (op_mul (op_mul x0 x1) x2))))) (op_eC (op_eA (op_mul (op_eA op_one) (op_mul (op_mul x0 x1) x2)))) (op_eC (op_mul (op_eA op_one) (op_eA (op_mul (op_mul x0 x1) x2)))) (law_0 (op_eA (op_mul (op_eA op_one) (op_mul (op_mul x0 x1) x2)))) (@congrArg S_Alg S_Alg (op_eA (op_mul (op_eA op_one) (op_mul (op_mul x0 x1) x2))) (op_mul (op_eA op_one) (op_eA (op_mul (op_mul x0 x1) x2))) op_eC (law_4 op_one (op_mul (op_mul x0 x1) x2)))))))))
+theorem gat_CommutingSquare_n8_1_10372 : (∀ (x0 : S_Alg), (∀ (x1 : S_Alg), (∀ (x2 : S_Alg), (∀ (x3 : S_Alg), (@Eq S_Alg (op_eC (op_mul x3 (op_eA (op_mul (op_mul x0 x1) x2)))) (op_eD (op_eA (op_mul x3 (op_mul (op_eA (op_eA (op_mul (op_mul x0 x1) x2))) op_one))))))))) :=
+  (fun (x0 : S_Alg) => (fun (x1 : S_Alg) => (fun (x2 : S_Alg) => (fun (x3 : S_Alg) => (@Eq.symm S_Alg (op_eD (op_eA (op_mul x3 (op_mul (op_eA (op_eA (op_mul (op_mul x0 x1) x2))) op_one)))) (op_eC (op_mul x3 (op_eA (op_mul (op_mul x0 x1) x2)))) (@Eq.subst S_Alg (@Eq S_Alg (op_eD (op_eA (op_mul x3 (op_mul (op_eA (op_eA (op_mul (op_mul x0 x1) x2))) op_one))))) (op_eD (op_eA (op_mul x3 (op_eA (op_mul (op_mul x0 x1) x2))))) (op_eC (op_mul x3 (op_eA (op_mul (op_mul x0 x1) x2)))) (law_1 (op_mul x3 (op_eA (op_mul (op_mul x0 x1) x2)))) (@congrArg S_Alg S_Alg (op_eA (op_mul x3 (op_mul (op_eA (op_eA (op_mul (op_mul x0 x1) x2))) op_one))) (op_eA (op_mul x3 (op_eA (op_mul (op_mul x0 x1) x2)))) op_eD (@congrArg S_Alg S_Alg (op_mul x3 (op_mul (op_eA (op_eA (op_mul (op_mul x0 x1) x2))) op_one)) (op_mul x3 (op_eA (op_mul (op_mul x0 x1) x2))) op_eA (@congrArg S_Alg S_Alg (op_mul (op_eA (op_eA (op_mul (op_mul x0 x1) x2))) op_one) (op_eA (op_mul (op_mul x0 x1) x2)) (op_mul x3) (@Eq.trans S_Alg (op_mul (op_eA (op_eA (op_mul (op_mul x0 x1) x2))) op_one) (op_eA (op_eA (op_mul (op_mul x0 x1) x2))) (op_eA (op_mul (op_mul x0 x1) x2)) (law_7 (op_eA (op_eA (op_mul (op_mul x0 x1) x2)))) (law_2 (op_mul (op_mul x0 x1) x2))))))))))))

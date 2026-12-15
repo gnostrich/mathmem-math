@@ -1,0 +1,41 @@
+{-# OPTIONS --cubical --safe #-}
+module MathMem.ExternalMath.MathlibLeftDistribClass.MathlibLeftDistribClass01ImpFb81e00e where
+
+open import MathMem.Prelude
+
+module _
+  (S-S : (Type lzero))
+  (op-add : ((x0 : S-S) → ((x1 : S-S) → S-S)))
+  (op-mul : ((x0 : S-S) → ((x1 : S-S) → S-S)))
+  (law-0 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : S-S) → ((op-mul x0 (op-add x1 x2)) ≡ (op-add (op-mul x0 x1) (op-mul x0 x2)))))))
+  where
+  gat-Mathlib-LeftDistribClass-n5-0-9607 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : ((op-mul x0 x1) ≡ (op-mul x1 x0))) → ((x3 : S-S) → ((x4 : S-S) → ((op-mul x4 (op-mul (op-mul x1 x0) x3)) ≡ (op-mul x4 (op-mul (op-mul x0 x1) x3))))))))
+  gat-Mathlib-LeftDistribClass-n5-0-9607 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (λ x4 → (cong (op-mul x4) (cong (λ f → f x3) (cong op-mul (sym x2)))))))))
+  gat-Mathlib-LeftDistribClass-n2-1-9606 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : ((op-mul x0 x1) ≡ (op-mul x1 x0))) → ((x3 : S-S) → ((x4 : S-S) → ((op-add x4 (op-mul x3 (op-mul x0 x1))) ≡ (op-add x4 (op-mul x3 (op-mul x1 x0)))))))))
+  gat-Mathlib-LeftDistribClass-n2-1-9606 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (λ x4 → (cong (op-add x4) (cong (op-mul x3) x2)))))))
+  gat-Mathlib-LeftDistribClass-n2-0-9501 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : ((op-add x0 x1) ≡ (op-add x1 x0))) → ((x3 : S-S) → ((x4 : S-S) → ((op-mul x4 (op-mul x3 (op-add x1 x0))) ≡ (op-mul x4 (op-add (op-mul x3 x0) (op-mul x3 x1)))))))))
+  gat-Mathlib-LeftDistribClass-n2-0-9501 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (λ x4 → (cong (op-mul x4) (sym ((sym (law-0 x3 x0 x1)) ∙ (cong (op-mul x3) x2)))))))))
+  gat-Mathlib-LeftDistribClass-n2-0-9402 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : S-S) → ((x3 : S-S) → ((x4 : S-S) → ((op-mul x4 (op-add x3 (op-mul x0 (op-add x1 x2)))) ≡ (op-mul x4 (op-add x3 (op-add (op-mul x0 x1) (op-mul x0 x2))))))))))
+  gat-Mathlib-LeftDistribClass-n2-0-9402 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (λ x4 → (cong (op-mul x4) (cong (op-add x3) (law-0 x0 x1 x2))))))))
+  gat-Mathlib-LeftDistribClass-n2-1-9501 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : S-S) → ((op-mul x0 (op-add x1 (op-mul x0 (op-add x1 x2)))) ≡ (op-mul x0 (op-add x1 (op-add (op-mul x0 x1) (op-mul x0 x2))))))))
+  gat-Mathlib-LeftDistribClass-n2-1-9501 = (λ x0 → (λ x1 → (λ x2 → (gat-Mathlib-LeftDistribClass-n2-0-9402 x0 x1 x2 x1 x0))))
+  gat-Mathlib-LeftDistribClass-imp2-2-9501 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : ((op-add x0 x1) ≡ (op-add x1 x0))) → ((x3 : S-S) → ((op-mul x3 (op-add x1 x0)) ≡ (op-mul x3 (op-add x0 x1)))))))
+  gat-Mathlib-LeftDistribClass-imp2-2-9501 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (cong (op-mul x3) (sym x2))))))
+  gat-Mathlib-LeftDistribClass-n2-3-9303 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : S-S) → ((op-mul x0 (op-add x1 (op-mul x0 (op-add x1 x2)))) ≡ (op-add (op-mul x0 x1) (op-mul x0 (op-add (op-mul x0 x1) (op-mul x0 x2))))))))
+  gat-Mathlib-LeftDistribClass-n2-3-9303 = (λ x0 → (λ x1 → (λ x2 → (transport (cong (λ y-eq → (op-mul x0 (op-add x1 (op-mul x0 (op-add x1 x2)))) ≡ y-eq) (law-0 x0 x1 (op-add (op-mul x0 x1) (op-mul x0 x2)))) (cong (op-mul x0) (cong (op-add x1) (law-0 x0 x1 x2)))))))
+  gat-Mathlib-LeftDistribClass-n2-0-9303 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : S-S) → ((op-add (op-mul x0 (op-mul x0 (op-add x1 x2))) (op-mul x0 x2)) ≡ (op-mul x0 (op-add (op-mul x0 (op-add x1 x2)) x2))))))
+  gat-Mathlib-LeftDistribClass-n2-0-9303 = (λ x0 → (λ x1 → (λ x2 → ((sym (law-0 x0 (op-mul x0 (op-add x1 x2)) x2)) ∙ refl))))
+  gat-Mathlib-LeftDistribClass-n2-4-9303 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : S-S) → ((x3 : S-S) → ((x4 : S-S) → ((op-add x4 (op-mul x3 (op-mul x0 (op-add x1 x2)))) ≡ (op-add x4 (op-mul x3 (op-add (op-mul x0 x1) (op-mul x0 x2))))))))))
+  gat-Mathlib-LeftDistribClass-n2-4-9303 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (λ x4 → (cong (op-add x4) (cong (op-mul x3) (law-0 x0 x1 x2))))))))
+  gat-Mathlib-LeftDistribClass-imp2-2-9303 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : ((op-add x0 x1) ≡ (op-add x1 x0))) → ((x3 : S-S) → ((op-mul x3 (op-add x1 x0)) ≡ (op-mul x3 (op-add x0 x1)))))))
+  gat-Mathlib-LeftDistribClass-imp2-2-9303 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (cong (op-mul x3) (sym x2))))))
+  gat-Mathlib-LeftDistribClass-imp2-2-9403 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : ((op-mul x0 x1) ≡ (op-mul x1 x0))) → ((x3 : S-S) → ((op-mul x3 (op-mul x1 x0)) ≡ (op-mul x3 (op-mul x0 x1)))))))
+  gat-Mathlib-LeftDistribClass-imp2-2-9403 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (cong (op-mul x3) (sym x2))))))
+  gat-Mathlib-LeftDistribClass-n2-1-9403 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : S-S) → ((x3 : S-S) → ((x4 : S-S) → ((op-add x4 (op-add x3 (op-mul x0 (op-add x1 x2)))) ≡ (op-add x4 (op-add x3 (op-add (op-mul x0 x1) (op-mul x0 x2))))))))))
+  gat-Mathlib-LeftDistribClass-n2-1-9403 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (λ x4 → (cong (op-add x4) (cong (op-add x3) (law-0 x0 x1 x2))))))))
+  gat-Mathlib-LeftDistribClass-n2-0-9403 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : S-S) → ((x3 : S-S) → ((x4 : S-S) → ((op-mul x4 (op-add x3 (op-add (op-mul x0 x1) (op-mul x0 x2)))) ≡ (op-add (op-mul x4 x3) (op-mul x4 (op-mul x0 (op-add x1 x2))))))))))
+  gat-Mathlib-LeftDistribClass-n2-0-9403 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (λ x4 → (transport (cong (λ y-eq → (op-mul x4 (op-add x3 (op-add (op-mul x0 x1) (op-mul x0 x2)))) ≡ y-eq) (law-0 x4 x3 (op-mul x0 (op-add x1 x2)))) (cong (op-mul x4) (cong (op-add x3) ((sym (law-0 x0 x1 x2)) ∙ refl)))))))))
+  gat-Mathlib-LeftDistribClass-n2-1-9402 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : S-S) → ((op-mul x0 (op-add x1 (op-mul x0 (op-add x1 x2)))) ≡ (op-add (op-mul x0 x1) (op-mul x0 (op-add (op-mul x0 x1) (op-mul x0 x2))))))))
+  gat-Mathlib-LeftDistribClass-n2-1-9402 = (λ x0 → (λ x1 → (λ x2 → (transport (cong (λ y-eq → (op-mul x0 (op-add x1 (op-mul x0 (op-add x1 x2)))) ≡ y-eq) (law-0 x0 x1 (op-add (op-mul x0 x1) (op-mul x0 x2)))) (cong (op-mul x0) (cong (op-add x1) (law-0 x0 x1 x2)))))))
+  gat-Mathlib-LeftDistribClass-n2-0-9703 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : ((op-mul x0 x1) ≡ (op-mul x1 x0))) → ((x3 : S-S) → ((x4 : S-S) → ((op-add x4 (op-mul x3 (op-mul x0 x1))) ≡ (op-add x4 (op-mul x3 (op-mul x1 x0)))))))))
+  gat-Mathlib-LeftDistribClass-n2-0-9703 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (λ x4 → (gat-Mathlib-LeftDistribClass-n2-1-9606 x0 x1 x2 x3 x4))))))

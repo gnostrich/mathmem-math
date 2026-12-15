@@ -1,0 +1,46 @@
+{-# OPTIONS --cubical --safe #-}
+module MathMem.ExternalMath.MathlibHasDistribNeg.MathlibHasDistribNeg01ImpB438d885 where
+
+open import MathMem.Prelude
+
+module _
+  (S-S : (Type lzero))
+  (op-mul : ((x0 : S-S) → ((x1 : S-S) → S-S)))
+  (op-neg : ((x0 : S-S) → S-S))
+  (law-0 : ((x0 : S-S) → ((x1 : S-S) → ((op-mul (op-neg x0) x1) ≡ (op-neg (op-mul x0 x1))))))
+  (law-1 : ((x0 : S-S) → ((x1 : S-S) → ((op-mul x0 (op-neg x1)) ≡ (op-neg (op-mul x0 x1))))))
+  where
+  inv-Mathlib-HasDistribNeg-0 : (x : S-S) → S-S
+  inv-Mathlib-HasDistribNeg-0 x = (op-neg (op-neg x))
+  gat-Mathlib-HasDistribNeg-n7-1-9811 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : S-S) → ((op-neg (op-mul x2 (op-neg (op-mul (op-mul (op-neg x1) x2) x1)))) ≡ (op-mul (op-neg x2) (op-mul (op-neg (op-mul x1 (op-neg x2))) x1))))))
+  gat-Mathlib-HasDistribNeg-n7-1-9811 = (λ x0 → (λ x1 → (λ x2 → (sym ((law-0 x2 (op-mul (op-neg (op-mul x1 (op-neg x2))) x1)) ∙ (cong op-neg (cong (op-mul x2) ((law-0 (op-mul x1 (op-neg x2)) x1) ∙ (cong op-neg (cong (λ f → f x1) (cong op-mul (sym (transport (cong (λ y-eq → (op-mul (op-neg x1) x2) ≡ y-eq) (sym (law-1 x1 x2))) (law-0 x1 x2))))))))))))))
+  gat-Mathlib-HasDistribNeg-n7-0-9811 : ((x0 : S-S) → ((x1 : S-S) → ((op-mul (op-neg x0) (op-mul (op-neg x0) (op-mul (op-neg x0) x1))) ≡ (op-mul x0 (op-neg (op-neg (op-mul x0 (op-mul x0 (op-neg x1)))))))))
+  gat-Mathlib-HasDistribNeg-n7-0-9811 = (λ x0 → (λ x1 → (transport (cong (λ y-eq → (op-mul (op-neg x0) (op-mul (op-neg x0) (op-mul (op-neg x0) x1))) ≡ y-eq) (sym (law-1 x0 (op-neg (op-mul x0 (op-mul x0 (op-neg x1))))))) ((law-0 x0 (op-mul (op-neg x0) (op-mul (op-neg x0) x1))) ∙ (cong op-neg (cong (op-mul x0) ((law-0 x0 (op-mul (op-neg x0) x1)) ∙ (cong op-neg (cong (op-mul x0) (transport (cong (λ y-eq → (op-mul (op-neg x0) x1) ≡ y-eq) (sym (law-1 x0 x1))) (law-0 x0 x1)))))))))))
+  gat-Mathlib-HasDistribNeg-n3-0-9404 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : S-S) → ((op-mul x2 (op-neg (op-mul x0 (op-mul (op-neg x0) x1)))) ≡ (op-mul x2 (op-neg (op-mul x0 (op-neg (op-mul x0 x1)))))))))
+  gat-Mathlib-HasDistribNeg-n3-0-9404 = (λ x0 → (λ x1 → (λ x2 → (cong (op-mul x2) (cong op-neg (cong (op-mul x0) (law-0 x0 x1)))))))
+  gat-Mathlib-HasDistribNeg-n4-1-9705 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : S-S) → ((op-neg (op-mul x2 (op-neg (op-mul x0 (op-mul (op-neg x0) x1))))) ≡ (op-neg (op-neg (op-neg (op-mul x2 (op-mul x0 (op-mul x0 x1))))))))))
+  gat-Mathlib-HasDistribNeg-n4-1-9705 = (λ x0 → (λ x1 → (λ x2 → (cong op-neg ((gat-Mathlib-HasDistribNeg-n3-0-9404 x0 x1 x2) ∙ ((law-1 x2 (op-mul x0 (op-neg (op-mul x0 x1)))) ∙ (cong op-neg (transport (cong (λ y-eq → (op-mul x2 (op-mul x0 (op-neg (op-mul x0 x1)))) ≡ y-eq) (law-1 x2 (op-mul x0 (op-mul x0 x1)))) (cong (op-mul x2) (law-1 x0 (op-mul x0 x1)))))))))))
+  gat-Mathlib-HasDistribNeg-n2-0-9402 : ((x0 : S-S) → ((x1 : S-S) → ((op-neg (op-mul (op-neg x0) (op-mul (op-neg x0) x1))) ≡ (op-neg (op-neg (op-mul x0 (op-mul (op-neg x0) x1)))))))
+  gat-Mathlib-HasDistribNeg-n2-0-9402 = (λ x0 → (λ x1 → (cong op-neg (law-0 x0 (op-mul (op-neg x0) x1)))))
+  gat-Mathlib-HasDistribNeg-n3-3-9704 : ((x0 : S-S) → ((x1 : S-S) → ((op-mul (op-neg (op-mul x0 (op-mul (op-neg x0) x1))) (op-neg x1)) ≡ (op-mul (op-neg (op-mul (op-neg x0) (op-mul (op-neg x0) x1))) x1))))
+  gat-Mathlib-HasDistribNeg-n3-3-9704 = (λ x0 → (λ x1 → ((law-1 (op-neg (op-mul x0 (op-mul (op-neg x0) x1))) x1) ∙ (sym (transport (cong (λ y-eq → (op-mul (op-neg (op-mul (op-neg x0) (op-mul (op-neg x0) x1))) x1) ≡ y-eq) (law-0 (op-neg (op-mul x0 (op-mul (op-neg x0) x1))) x1)) (cong (λ f → f x1) (cong op-mul (gat-Mathlib-HasDistribNeg-n2-0-9402 x0 x1))))))))
+  gat-Mathlib-HasDistribNeg-n3-1-9704 : ((x0 : S-S) → ((x1 : S-S) → ((op-neg (op-neg (op-mul x0 (op-neg (op-mul x0 (op-mul x0 (op-neg x1))))))) ≡ (op-neg (op-mul (op-neg x0) (op-mul (op-neg x0) (op-mul (op-neg x0) x1)))))))
+  gat-Mathlib-HasDistribNeg-n3-1-9704 = (λ x0 → (λ x1 → (cong op-neg (sym ((law-0 x0 (op-mul (op-neg x0) (op-mul (op-neg x0) x1))) ∙ (cong op-neg (cong (op-mul x0) ((law-0 x0 (op-mul (op-neg x0) x1)) ∙ (cong op-neg (cong (op-mul x0) ((law-0 x0 x1) ∙ (sym (law-1 x0 x1)))))))))))))
+  gat-Mathlib-HasDistribNeg-n4-1-9606 : ((x0 : S-S) → ((x1 : S-S) → ((op-neg (op-mul (op-neg x0) (op-mul (op-neg x0) (op-mul (op-neg x0) x1)))) ≡ (op-neg (op-neg (op-mul x0 (op-mul x0 (op-mul (op-neg x0) (op-neg x1)))))))))
+  gat-Mathlib-HasDistribNeg-n4-1-9606 = (λ x0 → (λ x1 → (cong op-neg ((law-0 x0 (op-mul (op-neg x0) (op-mul (op-neg x0) x1))) ∙ (cong op-neg (cong (op-mul x0) ((law-0 x0 (op-mul (op-neg x0) x1)) ∙ (sym (transport (cong (λ y-eq → (op-mul x0 (op-mul (op-neg x0) (op-neg x1))) ≡ y-eq) (law-1 x0 (op-mul (op-neg x0) x1))) (cong (op-mul x0) (law-1 (op-neg x0) x1)))))))))))
+  gat-Mathlib-HasDistribNeg-n2-1-9402 : ((x0 : S-S) → ((x1 : S-S) → ((op-neg (op-mul x0 (op-mul (op-neg x0) x1))) ≡ (op-mul x0 (op-neg (op-mul (op-neg x0) x1))))))
+  gat-Mathlib-HasDistribNeg-n2-1-9402 = (λ x0 → (λ x1 → (sym (law-1 x0 (op-mul (op-neg x0) x1)))))
+  gat-Mathlib-HasDistribNeg-n4-0-9606 : ((x0 : S-S) → ((x1 : S-S) → ((op-mul x0 (op-neg (op-mul (op-neg x0) (op-mul x0 (op-neg x1))))) ≡ (op-mul (op-neg x0) (op-neg (op-mul x0 (op-mul x0 (op-neg x1))))))))
+  gat-Mathlib-HasDistribNeg-n4-0-9606 = (λ x0 → (λ x1 → (sym (transport (cong (λ y-eq → (op-mul (op-neg x0) (op-neg (op-mul x0 (op-mul x0 (op-neg x1))))) ≡ y-eq) (gat-Mathlib-HasDistribNeg-n2-1-9402 x0 (op-mul x0 (op-neg x1)))) ((law-0 x0 (op-neg (op-mul x0 (op-mul x0 (op-neg x1))))) ∙ (cong op-neg (cong (op-mul x0) (sym (law-0 x0 (op-mul x0 (op-neg x1)))))))))))
+  gat-Mathlib-HasDistribNeg-n2-0-9501 : ((x0 : S-S) → ((x1 : S-S) → ((op-mul (op-neg x0) (op-mul x0 (op-neg (op-mul (op-neg x0) x1)))) ≡ (op-neg (op-mul x0 (op-neg (op-mul x0 (op-mul (op-neg x0) x1))))))))
+  gat-Mathlib-HasDistribNeg-n2-0-9501 = (λ x0 → (λ x1 → ((law-0 x0 (op-mul x0 (op-neg (op-mul (op-neg x0) x1)))) ∙ (cong op-neg (cong (op-mul x0) (law-1 x0 (op-mul (op-neg x0) x1)))))))
+  gat-Mathlib-HasDistribNeg-n2-0-9303 : ((x0 : S-S) → ((x1 : S-S) → ((op-mul (op-mul (op-neg (op-mul x0 (op-neg x1))) x1) (op-neg x1)) ≡ (op-neg (op-mul (op-mul (op-neg (op-mul x0 (op-neg x1))) x1) x1)))))
+  gat-Mathlib-HasDistribNeg-n2-0-9303 = (λ x0 → (λ x1 → (law-1 (op-mul (op-neg (op-mul x0 (op-neg x1))) x1) x1)))
+  gat-Mathlib-HasDistribNeg-n2-1-9303 : ((x0 : S-S) → ((x1 : S-S) → ((x2 : S-S) → ((op-neg (op-mul x2 (op-mul (op-neg x0) x1))) ≡ (op-neg (op-mul x2 (op-neg (op-mul x0 x1))))))))
+  gat-Mathlib-HasDistribNeg-n2-1-9303 = (λ x0 → (λ x1 → (λ x2 → (cong op-neg (cong (op-mul x2) (law-0 x0 x1))))))
+  gat-Mathlib-HasDistribNeg-imp2-2-9403 : ((x0 : S-S) → ((x1 : ((op-neg (op-neg x0)) ≡ (op-neg x0))) → ((op-neg (op-neg x0)) ≡ (op-neg (op-neg (op-neg x0))))))
+  gat-Mathlib-HasDistribNeg-imp2-2-9403 = (λ x0 → (λ x1 → (sym (cong op-neg x1))))
+  gat-Mathlib-HasDistribNeg-n2-0-9403 : ((x0 : S-S) → ((x1 : S-S) → ((op-neg (op-mul x0 (op-neg (op-mul x0 (op-mul (op-neg x0) x1))))) ≡ (op-mul (op-neg x0) (op-neg (op-mul x0 (op-mul (op-neg x0) x1)))))))
+  gat-Mathlib-HasDistribNeg-n2-0-9403 = (λ x0 → (λ x1 → (sym (law-0 x0 (op-neg (op-mul x0 (op-mul (op-neg x0) x1)))))))
+  gat-Mathlib-HasDistribNeg-imp7-2-9812 : ((x0 : S-S) → ((x1 : ((op-neg x0) ≡ (inv-Mathlib-HasDistribNeg-0 x0))) → ((x2 : S-S) → ((op-mul x2 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 x0))))))) ≡ (op-mul x2 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (op-neg x0)))))))))))
+  gat-Mathlib-HasDistribNeg-imp7-2-9812 = (λ x0 → (λ x1 → (λ x2 → ((law-1 x2 (op-neg (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 x0))))))) ∙ (sym (transport (cong (λ y-eq → (op-mul x2 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (op-neg x0))))))) ≡ y-eq) (law-1 x2 (op-neg (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 (inv-Mathlib-HasDistribNeg-0 x0)))))))) (cong (op-mul x2) (cong inv-Mathlib-HasDistribNeg-0 (cong inv-Mathlib-HasDistribNeg-0 (cong inv-Mathlib-HasDistribNeg-0 (cong inv-Mathlib-HasDistribNeg-0 (cong inv-Mathlib-HasDistribNeg-0 x1))))))))))))

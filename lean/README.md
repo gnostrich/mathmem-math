@@ -4,23 +4,15 @@ Every `.lean` file in `lean/MathMem/` is **completely self-contained** (no Mathl
 
 ## Directory Layout (Priority Order)
 
-1. `MathMem/OpenProblems/` — 28 theorems across 8 Track A theories (subfactors, finite-depth commuting squares, overlap quivers, planar/reflection algebras).
-2. `MathMem/ExternalMath/` — 15 theorems across 9 theories deterministically ingested from `github.com/openai/math` and Mathlib4.
+1. `MathMem/OpenProblems/` — 27 theorems across 8 Track A theories (subfactors, finite-depth commuting squares, overlap quivers, planar/reflection algebras).
+2. `MathMem/ExternalMath/` — 15 theorems across 9 theories deterministically ingested from `github.com/openai/math`, Paradigma Flywheel, and Mathlib4.
 3. `MathMem/SelfAlgebra/` — 3 theorems on `OrganismWiringAlgebra` (the equational wiring calculus governing MathMem's own neural rewrites).
 4. `MathMem/GeneralAlgebra/` — 40 top Pareto-nondominated theorems across 23 named algebraic & categorical theories.
 
 ## Verification
 
-Run the standalone check script from the repository root:
-
 ```bash
 ./verify_all.sh
-```
-
-Or check any single file directly:
-
-```bash
-lean lean/MathMem/OpenProblems/FiniteDepthCommutingSquare/<file>.lean
 ```
 
 Machine-readable metadata for every file is indexed in [`catalog.json`](catalog.json).

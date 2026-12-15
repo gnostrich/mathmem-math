@@ -1,0 +1,42 @@
+{-# OPTIONS --cubical --safe #-}
+module MathMem.GeneralAlgebra.CategoryOfPresheaves.CategoryOfPresheaves01DepB956472c where
+
+open import MathMem.Prelude
+
+module _
+  (S-Ob : (Type lzero))
+  (S-Hom : ((x0 : S-Ob) → ((x1 : S-Ob) → (Type lzero))))
+  (S-C0 : (Type lzero))
+  (S-CM : ((x0 : S-C0) → ((x1 : S-C0) → (Type lzero))))
+  (S-El : ((x0 : S-Ob) → ((x1 : S-C0) → (Type lzero))))
+  (op-id : ((x0 : S-Ob) → (S-Hom x0 x0)))
+  (op-compose : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : S-Ob) → ((x3 : (S-Hom x0 x1)) → ((x4 : (S-Hom x1 x2)) → (S-Hom x0 x2)))))))
+  (op-idC : ((x0 : S-C0) → (S-CM x0 x0)))
+  (op-compC : ((x0 : S-C0) → ((x1 : S-C0) → ((x2 : S-C0) → ((x3 : (S-CM x0 x1)) → ((x4 : (S-CM x1 x2)) → (S-CM x0 x2)))))))
+  (op-y : ((x0 : S-C0) → S-Ob))
+  (op-Yf : ((x0 : S-C0) → ((x1 : S-C0) → ((x2 : (S-CM x0 x1)) → (S-Hom (op-y x0) (op-y x1))))))
+  (op-term : S-Ob)
+  (op-bang : ((x0 : S-Ob) → (S-Hom x0 op-term)))
+  (op-prod : ((x0 : S-Ob) → ((x1 : S-Ob) → S-Ob)))
+  (op-pr1 : ((x0 : S-Ob) → ((x1 : S-Ob) → (S-Hom (op-prod x0 x1) x0))))
+  (op-pr2 : ((x0 : S-Ob) → ((x1 : S-Ob) → (S-Hom (op-prod x0 x1) x1))))
+  (op-pair : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : S-Ob) → ((x3 : (S-Hom x0 x1)) → ((x4 : (S-Hom x0 x2)) → (S-Hom x0 (op-prod x1 x2))))))))
+  (op-yev : ((x0 : S-Ob) → ((x1 : S-C0) → ((x2 : (S-Hom (op-y x1) x0)) → (S-El x0 x1)))))
+  (op-yinv : ((x0 : S-Ob) → ((x1 : S-C0) → ((x2 : (S-El x0 x1)) → (S-Hom (op-y x1) x0)))))
+  (law-2 : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : S-Ob) → ((x3 : S-Ob) → ((x4 : (S-Hom x0 x1)) → ((x5 : (S-Hom x1 x2)) → ((x6 : (S-Hom x2 x3)) → ((op-compose x0 x2 x3 (op-compose x0 x1 x2 x4 x5) x6) ≡ (op-compose x0 x1 x3 x4 (op-compose x1 x2 x3 x5 x6)))))))))))
+  (law-4 : ((x0 : S-Ob) → ((x1 : (S-Hom x0 op-term)) → (x1 ≡ (op-bang x0)))))
+  (law-8 : ((x0 : S-C0) → ((x1 : S-C0) → ((x2 : S-C0) → ((x3 : (S-CM x0 x1)) → ((x4 : (S-CM x1 x2)) → ((op-Yf x0 x2 (op-compC x0 x1 x2 x3 x4)) ≡ (op-compose (op-y x0) (op-y x1) (op-y x2) (op-Yf x0 x1 x3) (op-Yf x1 x2 x4)))))))))
+  (law-9 : ((x0 : S-Ob) → ((x1 : S-C0) → ((x2 : (S-El x0 x1)) → ((op-yev x0 x1 (op-yinv x0 x1 x2)) ≡ x2)))))
+  where
+  gat-MathMem-category-of-presheaves-n2-1-7102 : ((x0 : S-Ob) → ((x1 : S-C0) → ((x2 : (S-El x0 x1)) → ((op-yinv x0 x1 x2) ≡ (op-yinv x0 x1 (op-yev x0 x1 (op-yinv x0 x1 x2)))))))
+  gat-MathMem-category-of-presheaves-n2-1-7102 = (λ x0 → (λ x1 → (λ x2 → (cong (op-yinv x0 x1) (sym (law-9 x0 x1 x2))))))
+  gat-MathMem-category-of-presheaves-n5-0-9811 : ((x0 : S-Ob) → ((x1 : S-C0) → ((x2 : (S-El x0 x1)) → ((op-yinv x0 x1 x2) ≡ (op-yinv x0 x1 (op-yev x0 x1 (op-yinv x0 x1 x2)))))))
+  gat-MathMem-category-of-presheaves-n5-0-9811 = (λ x0 → (λ x1 → (λ x2 → (gat-MathMem-category-of-presheaves-n2-1-7102 x0 x1 x2))))
+  gat-MathMem-category-of-presheaves-imp5-2-9607 : ((x0 : S-Ob) → ((x1 : S-Ob) → ((x2 : ((op-prod x0 x1) ≡ (op-prod x1 x0))) → ((x3 : S-Ob) → ((x4 : S-Ob) → ((x5 : S-Ob) → ((op-prod x5 (op-prod x4 (op-prod x3 (op-prod x0 x1)))) ≡ (op-prod x5 (op-prod x4 (op-prod x3 (op-prod x1 x0)))))))))))
+  gat-MathMem-category-of-presheaves-imp5-2-9607 = (λ x0 → (λ x1 → (λ x2 → (λ x3 → (λ x4 → (λ x5 → (cong (op-prod x5) (cong (op-prod x4) (cong (op-prod x3) x2)))))))))
+  gat-MathMem-category-of-presheaves-n3-0-9607 : ((x0 : S-Ob) → ((x1 : S-C0) → ((x2 : (S-El x0 x1)) → ((op-yev x0 x1 (op-yinv x0 x1 (op-yev x0 x1 (op-yinv x0 x1 x2)))) ≡ x2))))
+  gat-MathMem-category-of-presheaves-n3-0-9607 = (λ x0 → (λ x1 → (λ x2 → (transport (cong (λ y-eq → (op-yev x0 x1 (op-yinv x0 x1 (op-yev x0 x1 (op-yinv x0 x1 x2)))) ≡ y-eq) (law-9 x0 x1 x2)) (law-9 x0 x1 (op-yev x0 x1 (op-yinv x0 x1 x2)))))))
+  gat-MathMem-category-of-presheaves-n2-0-9501 : ((x0 : S-Ob) → ((x1 : S-C0) → ((x2 : (S-El x0 x1)) → (x2 ≡ (op-yev x0 x1 (op-yinv x0 x1 (op-yev x0 x1 (op-yinv x0 x1 x2))))))))
+  gat-MathMem-category-of-presheaves-n2-0-9501 = (λ x0 → (λ x1 → (λ x2 → (sym (transport (cong (λ y-eq → (op-yev x0 x1 (op-yinv x0 x1 (op-yev x0 x1 (op-yinv x0 x1 x2)))) ≡ y-eq) (law-9 x0 x1 x2)) (law-9 x0 x1 (op-yev x0 x1 (op-yinv x0 x1 x2))))))))
+  gat-MathMem-category-of-presheaves-n4-0-9812 : ((x0 : S-Ob) → ((x1 : S-C0) → ((x2 : (S-El x0 x1)) → ((op-yinv x0 x1 x2) ≡ (op-yinv x0 x1 (op-yev x0 x1 (op-yinv x0 x1 x2)))))))
+  gat-MathMem-category-of-presheaves-n4-0-9812 = (λ x0 → (λ x1 → (λ x2 → (gat-MathMem-category-of-presheaves-n2-1-7102 x0 x1 x2))))

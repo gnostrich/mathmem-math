@@ -1,11 +1,11 @@
 /-
   MathMem Formal Archive — OpenProblems / FiniteDepthCommutingSquare
-  Theorem:      gat_FiniteDepthCommutingSquare_n5_3_9607
+  Theorem:      gat_FiniteDepthCommutingSquare_n8_0_10372
   Properties:   multi-hop / helper
-  Operators:    eC1, eC2, j2, mul, stab (5 distinct)
-  Proof depth:  13 inlined steps (7 direct, 1 lemma hop(s))
+  Operators:    eC1, eC2, eInt, mul, stab (5 distinct)
+  Proof depth:  31 inlined steps (16 direct, 2 lemma hop(s))
   Verifier:     Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release) (standalone, complete kernel proof)
-  Source wave:  Wave 27
+  Source wave:  Wave 33
 -/
 axiom S_Alg : Type
 axiom op_tau : S_Alg
@@ -40,5 +40,5 @@ theorem gat_FiniteDepthCommutingSquare_n3_0_8304 : (∀ (x0 : S_Alg), (@Eq S_Alg
 theorem gat_FiniteDepthCommutingSquare_n2_0_8302 : (∀ (x0 : S_Alg), (@Eq S_Alg (op_eInt (op_eC2 (op_eInt x0))) (op_eC1 (op_eInt (op_eC2 (op_eInt x0)))))) := (fun (x0 : S_Alg) => (@Eq.symm S_Alg (op_eC1 (op_eInt (op_eC2 (op_eInt x0)))) (op_eInt (op_eC2 (op_eInt x0))) (law_3 (op_eC2 (op_eInt x0)))))
 @[reducible] noncomputable def inv_FiniteDepthCommutingSquare_0 (x : S_Alg) : S_Alg := op_stab (op_eC1 x)
 
-theorem gat_FiniteDepthCommutingSquare_n5_3_9607 : (∀ (x0 : S_Alg), (@Eq S_Alg (op_stab (op_eC2 (op_stab (op_stab (op_eC1 (op_eC2 (op_mul (op_mul op_j2 x0) op_j2))))))) (op_stab (op_eC2 (op_eC1 (op_eC2 (op_mul (op_eC2 x0) op_j2))))))) :=
-  (fun (x0 : S_Alg) => (@congrArg S_Alg S_Alg (op_eC2 (op_stab (op_stab (op_eC1 (op_eC2 (op_mul (op_mul op_j2 x0) op_j2)))))) (op_eC2 (op_eC1 (op_eC2 (op_mul (op_eC2 x0) op_j2)))) op_stab (@congrArg S_Alg S_Alg (op_stab (op_stab (op_eC1 (op_eC2 (op_mul (op_mul op_j2 x0) op_j2))))) (op_eC1 (op_eC2 (op_mul (op_eC2 x0) op_j2))) op_eC2 (@Eq.subst S_Alg (@Eq S_Alg (op_stab (op_stab (op_eC1 (op_eC2 (op_mul (op_mul op_j2 x0) op_j2)))))) (op_stab (op_eC1 (op_eC2 (op_mul (op_mul op_j2 x0) op_j2)))) (op_eC1 (op_eC2 (op_mul (op_eC2 x0) op_j2))) (gat_FiniteDepthCommutingSquare_n2_0_8301 x0) (@congrArg S_Alg S_Alg (op_stab (op_eC1 (op_eC2 (op_mul (op_mul op_j2 x0) op_j2)))) (op_eC1 (op_eC2 (op_mul (op_mul op_j2 x0) op_j2))) op_stab (law_5 (op_mul (op_mul op_j2 x0) op_j2)))))))
+theorem gat_FiniteDepthCommutingSquare_n8_0_10372 : (∀ (x0 : S_Alg), (∀ (x1 : S_Alg), (@Eq S_Alg (op_mul x1 (op_eC1 (op_eC2 (op_eC1 (op_eInt (op_eInt (op_eC1 (op_eC1 (op_eInt x0))))))))) (op_mul x1 (op_stab (op_eC1 (op_eC2 (op_eInt (op_eC1 (op_eInt (op_eC2 (op_eInt x0)))))))))))) :=
+  (fun (x0 : S_Alg) => (fun (x1 : S_Alg) => (@congrArg S_Alg S_Alg (op_eC1 (op_eC2 (op_eC1 (op_eInt (op_eInt (op_eC1 (op_eC1 (op_eInt x0)))))))) (op_stab (op_eC1 (op_eC2 (op_eInt (op_eC1 (op_eInt (op_eC2 (op_eInt x0)))))))) (op_mul x1) (@Eq.subst S_Alg (@Eq S_Alg (op_eC1 (op_eC2 (op_eC1 (op_eInt (op_eInt (op_eC1 (op_eC1 (op_eInt x0))))))))) (op_eC1 (op_eC2 (op_eInt (op_eC1 (op_eInt (op_eInt x0)))))) (op_stab (op_eC1 (op_eC2 (op_eInt (op_eC1 (op_eInt (op_eC2 (op_eInt x0)))))))) (@Eq.symm S_Alg (op_stab (op_eC1 (op_eC2 (op_eInt (op_eC1 (op_eInt (op_eC2 (op_eInt x0)))))))) (op_eC1 (op_eC2 (op_eInt (op_eC1 (op_eInt (op_eInt x0)))))) (gat_FiniteDepthCommutingSquare_n3_1_8403 x0)) (@congrArg S_Alg S_Alg (op_eC2 (op_eC1 (op_eInt (op_eInt (op_eC1 (op_eC1 (op_eInt x0))))))) (op_eC2 (op_eInt (op_eC1 (op_eInt (op_eInt x0))))) op_eC1 (@congrArg S_Alg S_Alg (op_eC1 (op_eInt (op_eInt (op_eC1 (op_eC1 (op_eInt x0)))))) (op_eInt (op_eC1 (op_eInt (op_eInt x0)))) op_eC2 (@Eq.trans S_Alg (op_eC1 (op_eInt (op_eInt (op_eC1 (op_eC1 (op_eInt x0)))))) (op_eInt (op_eInt (op_eC1 (op_eC1 (op_eInt x0))))) (op_eInt (op_eC1 (op_eInt (op_eInt x0)))) (law_3 (op_eInt (op_eC1 (op_eC1 (op_eInt x0))))) (@congrArg S_Alg S_Alg (op_eInt (op_eC1 (op_eC1 (op_eInt x0)))) (op_eC1 (op_eInt (op_eInt x0))) op_eInt (@Eq.subst S_Alg (@Eq S_Alg (op_eInt (op_eC1 (op_eC1 (op_eInt x0))))) (op_eInt (op_eC1 (op_eInt x0))) (op_eC1 (op_eInt (op_eInt x0))) (gat_FiniteDepthCommutingSquare_n2_1_8301 x0) (@congrArg S_Alg S_Alg (op_eC1 (op_eC1 (op_eInt x0))) (op_eC1 (op_eInt x0)) op_eInt (@congrArg S_Alg S_Alg (op_eC1 (op_eInt x0)) (op_eInt x0) op_eC1 (law_3 x0))))))))))))

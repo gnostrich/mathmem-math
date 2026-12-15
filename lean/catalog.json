@@ -1,22 +1,25 @@
 {
-  "generated_utc": "2026-12-15T09:55:26.198574+00:00",
+  "generated_utc": "2026-12-15T14:55:38.181372+00:00",
   "lean_version": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
-  "total_exported_theorems": 86,
-  "total_library_lemmas": 17629,
-  "total_mapped_theories": 1021,
+  "agda_version": "Agda version 2.6.3",
+  "total_exported_theorems": 85,
+  "total_agda_verified": 85,
+  "total_library_lemmas": 19087,
+  "total_mapped_theories": 1267,
+  "wave": 33,
   "section_counts": {
-    "OpenProblems": 28,
+    "OpenProblems": 27,
     "ExternalMath": 15,
     "SelfAlgebra": 3,
     "GeneralAlgebra": 40
   },
   "scan_stats": {
-    "raw_files_scanned": 12532,
+    "raw_files_scanned": 12844,
     "skipped_no_theorem": 14,
     "skipped_sorry_or_banned": 0,
-    "skipped_trivial_nesting": 6690,
+    "skipped_trivial_nesting": 6909,
     "skipped_axiom_echo": 280,
-    "skipped_low_op_diversity": 115
+    "skipped_low_op_diversity": 116
   },
   "theorems": [
     {
@@ -24,6 +27,8 @@
       "theory": "FiniteDepthCommutingSquare",
       "theorem": "gat_FiniteDepthCommutingSquare_imp5_2_9607",
       "path": "lean/MathMem/OpenProblems/FiniteDepthCommutingSquare/FiniteDepthCommutingSquare_01_Imp_41207aaa.lean",
+      "agda_path": "agda/MathMem/OpenProblems/FiniteDepthCommutingSquare/FiniteDepthCommutingSquare01Imp41207aaa.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "eC1",
@@ -42,118 +47,61 @@
     {
       "section": "OpenProblems",
       "theory": "FiniteDepthCommutingSquare",
-      "theorem": "gat_FiniteDepthCommutingSquare_n5_3_9607",
-      "path": "lean/MathMem/OpenProblems/FiniteDepthCommutingSquare/FiniteDepthCommutingSquare_02_Id_f6f5b93c.lean",
-      "distinct_ops": 5,
-      "operators": [
-        "eC1",
-        "eC2",
-        "j2",
-        "mul",
-        "stab"
-      ],
-      "is_implicational": false,
-      "has_dependent_transport": false,
-      "hop_depth": 1,
-      "direct_steps": 7,
-      "inlined_steps": 13,
-      "logical_richness": 1,
-      "wave": 27,
-      "goal_lean": "(\u2200 (x0 : S_Alg), (@Eq S_Alg (op_stab (op_eC2 (op_stab (op_stab (op_eC1 (op_eC2 (op_mul (op_mul op_j2 x0) op_j2))))))) (op_stab (op_eC2 (op_eC1 (op_eC2 (op_mul (op_eC2 x0) op_j2)))))))"
-    },
-    {
-      "section": "OpenProblems",
-      "theory": "FiniteDepthCommutingSquare",
-      "theorem": "gat_FiniteDepthCommutingSquare_n4_1_9705",
-      "path": "lean/MathMem/OpenProblems/FiniteDepthCommutingSquare/FiniteDepthCommutingSquare_03_Id_99d88630.lean",
-      "distinct_ops": 5,
-      "operators": [
-        "eC1",
-        "eC2",
-        "j2",
-        "mul",
-        "stab"
-      ],
-      "is_implicational": false,
-      "has_dependent_transport": false,
-      "hop_depth": 1,
-      "direct_steps": 7,
-      "inlined_steps": 13,
-      "logical_richness": 1,
-      "wave": 27,
-      "goal_lean": "(\u2200 (x0 : S_Alg), (@Eq S_Alg (op_stab (op_eC1 (op_stab (op_stab (op_eC1 (op_eC2 (op_mul (op_mul op_j2 x0) op_j2))))))) (op_stab (op_eC1 (op_eC1 (op_eC2 (op_mul (op_eC2 x0) op_j2)))))))"
-    },
-    {
-      "section": "OpenProblems",
-      "theory": "FiniteDepthCommutingSquare",
-      "theorem": "gat_FiniteDepthCommutingSquare_n3_0_9704",
-      "path": "lean/MathMem/OpenProblems/FiniteDepthCommutingSquare/FiniteDepthCommutingSquare_04_Id_f2a9d45c.lean",
-      "distinct_ops": 4,
+      "theorem": "gat_FiniteDepthCommutingSquare_n8_1_10322",
+      "path": "lean/MathMem/OpenProblems/FiniteDepthCommutingSquare/FiniteDepthCommutingSquare_02_Id_4ded2eff.lean",
+      "agda_path": "agda/MathMem/OpenProblems/FiniteDepthCommutingSquare/FiniteDepthCommutingSquare02Id4ded2eff.agda",
+      "agda_verified": true,
+      "distinct_ops": 8,
       "operators": [
         "eC1",
         "eC2",
         "eInt",
+        "j1",
+        "j2",
+        "mul",
+        "stab",
+        "tau"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": false,
+      "hop_depth": 1,
+      "direct_steps": 17,
+      "inlined_steps": 17,
+      "logical_richness": 1,
+      "wave": 33,
+      "goal_lean": "(@Eq S_Alg (op_stab (op_eC2 (op_eInt (inv_FiniteDepthCommutingSquare_0 (op_eInt (op_mul (op_mul op_j1 op_j2) op_j1)))))) (op_stab (op_eC2 (op_eC1 (op_eC2 (op_eInt (inv_FiniteDepthCommutingSquare_0 (op_eC2 (op_eInt (op_mul op_tau op_j1))))))))))"
+    },
+    {
+      "section": "OpenProblems",
+      "theory": "FiniteDepthCommutingSquare",
+      "theorem": "gat_FiniteDepthCommutingSquare_n8_0_10372",
+      "path": "lean/MathMem/OpenProblems/FiniteDepthCommutingSquare/FiniteDepthCommutingSquare_03_Id_8c816574.lean",
+      "agda_path": "agda/MathMem/OpenProblems/FiniteDepthCommutingSquare/FiniteDepthCommutingSquare03Id8c816574.agda",
+      "agda_verified": true,
+      "distinct_ops": 5,
+      "operators": [
+        "eC1",
+        "eC2",
+        "eInt",
+        "mul",
         "stab"
       ],
       "is_implicational": false,
       "has_dependent_transport": false,
       "hop_depth": 2,
-      "direct_steps": 14,
-      "inlined_steps": 29,
+      "direct_steps": 16,
+      "inlined_steps": 31,
       "logical_richness": 1,
-      "wave": 28,
-      "goal_lean": "(\u2200 (x0 : S_Alg), (@Eq S_Alg (op_stab (op_stab (op_eC1 (op_eC2 (op_eInt (op_eC1 (op_eInt (op_eC2 (op_eInt x0))))))))) (op_stab (op_eC1 (op_eC2 (op_eInt (op_eInt (op_eC1 (op_eC2 (op_eInt x0))))))))))"
-    },
-    {
-      "section": "OpenProblems",
-      "theory": "FiniteDepthCommutingSquare",
-      "theorem": "gat_FiniteDepthCommutingSquare_n3_4_9904",
-      "path": "lean/MathMem/OpenProblems/FiniteDepthCommutingSquare/FiniteDepthCommutingSquare_05_Id_4ac068f6.lean",
-      "distinct_ops": 6,
-      "operators": [
-        "eC1",
-        "eC2",
-        "j1",
-        "j2",
-        "mul",
-        "tau"
-      ],
-      "is_implicational": false,
-      "has_dependent_transport": false,
-      "hop_depth": 0,
-      "direct_steps": 5,
-      "inlined_steps": 5,
-      "logical_richness": 0,
-      "wave": 29,
-      "goal_lean": "(\u2200 (x0 : S_Alg), (@Eq S_Alg (op_eC1 (op_mul x0 (op_eC2 (op_mul (op_mul op_j1 op_j2) op_j1)))) (op_eC1 (op_mul x0 (op_eC2 (op_mul op_tau op_j1))))))"
-    },
-    {
-      "section": "OpenProblems",
-      "theory": "FiniteDepthCommutingSquare",
-      "theorem": "gat_FiniteDepthCommutingSquare_n2_0_9303",
-      "path": "lean/MathMem/OpenProblems/FiniteDepthCommutingSquare/FiniteDepthCommutingSquare_06_Id_7270babc.lean",
-      "distinct_ops": 5,
-      "operators": [
-        "eC1",
-        "eC2",
-        "eInt",
-        "mul",
-        "stab"
-      ],
-      "is_implicational": false,
-      "has_dependent_transport": false,
-      "hop_depth": 0,
-      "direct_steps": 17,
-      "inlined_steps": 17,
-      "logical_richness": 0,
-      "wave": 24,
-      "goal_lean": "(\u2200 (x0 : S_Alg), (\u2200 (x1 : S_Alg), (@Eq S_Alg (op_mul x1 (op_eC1 (op_eInt (op_eC2 (op_eInt (op_stab (op_eC1 (op_eC2 (op_eC1 (op_eC2 (op_eInt x0))))))))))) (op_mul x1 (op_eInt (op_eC1 (op_eInt (op_stab (op_eC1 (op_eC2 (op_eC1 (op_eInt x0))))))))))))"
+      "wave": 33,
+      "goal_lean": "(\u2200 (x0 : S_Alg), (\u2200 (x1 : S_Alg), (@Eq S_Alg (op_mul x1 (op_eC1 (op_eC2 (op_eC1 (op_eInt (op_eInt (op_eC1 (op_eC1 (op_eInt x0))))))))) (op_mul x1 (op_stab (op_eC1 (op_eC2 (op_eInt (op_eC1 (op_eInt (op_eC2 (op_eInt x0))))))))))))"
     },
     {
       "section": "OpenProblems",
       "theory": "DepthObstruction",
       "theorem": "gat_DepthObstruction_n3_0_9703",
       "path": "lean/MathMem/OpenProblems/DepthObstruction/DepthObstruction_01_Dep_9cd8fda9.lean",
+      "agda_path": "agda/MathMem/OpenProblems/DepthObstruction/DepthObstruction01Dep9cd8fda9.agda",
+      "agda_verified": true,
       "distinct_ops": 5,
       "operators": [
         "inc",
@@ -176,6 +124,8 @@
       "theory": "DepthObstruction",
       "theorem": "gat_DepthObstruction_n7_1_9811",
       "path": "lean/MathMem/OpenProblems/DepthObstruction/DepthObstruction_02_Id_5d93dd89.lean",
+      "agda_path": "agda/MathMem/OpenProblems/DepthObstruction/DepthObstruction02Id5d93dd89.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "fin1",
@@ -197,6 +147,8 @@
       "theory": "DepthObstruction",
       "theorem": "gat_DepthObstruction_n3_1_9903",
       "path": "lean/MathMem/OpenProblems/DepthObstruction/DepthObstruction_03_Id_0d281dce.lean",
+      "agda_path": "agda/MathMem/OpenProblems/DepthObstruction/DepthObstruction03Id0d281dce.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "fin2",
@@ -218,6 +170,8 @@
       "theory": "IntersectingCommutingSquares",
       "theorem": "gat_IntersectingCommutingSquares_imp5_2_9607",
       "path": "lean/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares_01_Imp_060c1b9c.lean",
+      "agda_path": "agda/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares01Imp060c1b9c.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "eA2",
@@ -239,6 +193,8 @@
       "theory": "IntersectingCommutingSquares",
       "theorem": "gat_IntersectingCommutingSquares_n2_0_9402",
       "path": "lean/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares_02_Id_44763395.lean",
+      "agda_path": "agda/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares02Id44763395.agda",
+      "agda_verified": true,
       "distinct_ops": 6,
       "operators": [
         "eA1",
@@ -260,8 +216,34 @@
     {
       "section": "OpenProblems",
       "theory": "IntersectingCommutingSquares",
+      "theorem": "gat_IntersectingCommutingSquares_n8_0_10372",
+      "path": "lean/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares_03_Id_3ef6f343.lean",
+      "agda_path": "agda/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares03Id3ef6f343.agda",
+      "agda_verified": true,
+      "distinct_ops": 5,
+      "operators": [
+        "eA2",
+        "eC1",
+        "eC2",
+        "eD2",
+        "eInt"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": false,
+      "hop_depth": 1,
+      "direct_steps": 17,
+      "inlined_steps": 17,
+      "logical_richness": 1,
+      "wave": 33,
+      "goal_lean": "(\u2200 (x0 : S_Alg), (@Eq S_Alg (inv_IntersectingCommutingSquares_0 (op_eC2 (op_eC2 (op_eInt (op_eD2 (op_eA2 (op_eA2 (op_eC2 (op_eInt x0))))))))) (inv_IntersectingCommutingSquares_0 (op_eC2 (op_eInt (op_eD2 (op_eA2 (op_eA2 (op_eC2 (op_eC2 (op_eC1 (op_eInt (op_eInt x0)))))))))))))"
+    },
+    {
+      "section": "OpenProblems",
+      "theory": "IntersectingCommutingSquares",
       "theorem": "gat_IntersectingCommutingSquares_n3_1_9903",
-      "path": "lean/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares_03_Id_aa8940b1.lean",
+      "path": "lean/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares_04_Id_aa8940b1.lean",
+      "agda_path": "agda/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares04IdAa8940b1.agda",
+      "agda_verified": true,
       "distinct_ops": 9,
       "operators": [
         "eA1",
@@ -287,7 +269,9 @@
       "section": "OpenProblems",
       "theory": "IntersectingCommutingSquares",
       "theorem": "gat_IntersectingCommutingSquares_n3_6_9903",
-      "path": "lean/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares_04_Id_63cf2f5a.lean",
+      "path": "lean/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares_05_Id_63cf2f5a.lean",
+      "agda_path": "agda/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares05Id63cf2f5a.agda",
+      "agda_verified": true,
       "distinct_ops": 8,
       "operators": [
         "eA1",
@@ -312,7 +296,9 @@
       "section": "OpenProblems",
       "theory": "IntersectingCommutingSquares",
       "theorem": "gat_IntersectingCommutingSquares_n3_3_9704",
-      "path": "lean/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares_05_Id_1bc7c8ef.lean",
+      "path": "lean/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares_06_Id_1bc7c8ef.lean",
+      "agda_path": "agda/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares06Id1bc7c8ef.agda",
+      "agda_verified": true,
       "distinct_ops": 8,
       "operators": [
         "eA1",
@@ -337,7 +323,9 @@
       "section": "OpenProblems",
       "theory": "IntersectingCommutingSquares",
       "theorem": "gat_IntersectingCommutingSquares_n7_0_9811",
-      "path": "lean/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares_06_Id_7e28c11e.lean",
+      "path": "lean/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares_07_Id_7e28c11e.lean",
+      "agda_path": "agda/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares07Id7e28c11e.agda",
+      "agda_verified": true,
       "distinct_ops": 7,
       "operators": [
         "eA1",
@@ -361,7 +349,9 @@
       "section": "OpenProblems",
       "theory": "IntersectingCommutingSquares",
       "theorem": "gat_IntersectingCommutingSquares_n3_0_9304",
-      "path": "lean/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares_07_Id_e1ce4642.lean",
+      "path": "lean/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares_08_Id_e1ce4642.lean",
+      "agda_path": "agda/MathMem/OpenProblems/IntersectingCommutingSquares/IntersectingCommutingSquares08IdE1ce4642.agda",
+      "agda_verified": true,
       "distinct_ops": 6,
       "operators": [
         "eA1",
@@ -385,6 +375,8 @@
       "theory": "OverlapQuiverGauge",
       "theorem": "gat_OverlapQuiverGauge_n8_0_10118",
       "path": "lean/MathMem/OpenProblems/OverlapQuiverGauge/OverlapQuiverGauge_01_Id_db7c4926.lean",
+      "agda_path": "agda/MathMem/OpenProblems/OverlapQuiverGauge/OverlapQuiverGauge01IdDb7c4926.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "amul",
@@ -404,8 +396,32 @@
     {
       "section": "OpenProblems",
       "theory": "OverlapQuiverGauge",
+      "theorem": "gat_OverlapQuiverGauge_n1_0_10372",
+      "path": "lean/MathMem/OpenProblems/OverlapQuiverGauge/OverlapQuiverGauge_02_Id_1e66a67b.lean",
+      "agda_path": "agda/MathMem/OpenProblems/OverlapQuiverGauge/OverlapQuiverGauge02Id1e66a67b.agda",
+      "agda_verified": true,
+      "distinct_ops": 3,
+      "operators": [
+        "amul",
+        "comp",
+        "hol"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": false,
+      "hop_depth": 1,
+      "direct_steps": 6,
+      "inlined_steps": 13,
+      "logical_richness": 1,
+      "wave": 33,
+      "goal_lean": "(\u2200 (x0 : S_Site), (\u2200 (x1 : S_Site), (\u2200 (x2 : (S_Path x0 x1)), (\u2200 (x3 : (S_Path x1 x0)), (\u2200 (x4 : S_Amp), (@Eq S_Amp (op_amul x4 (op_hol x0 (op_comp x0 x1 x0 x2 x3))) (op_amul x4 (op_hol x1 (op_comp x1 x0 x1 x3 x2)))))))))"
+    },
+    {
+      "section": "OpenProblems",
+      "theory": "OverlapQuiverGauge",
       "theorem": "gat_OverlapQuiverGauge_n1_0_10117",
-      "path": "lean/MathMem/OpenProblems/OverlapQuiverGauge/OverlapQuiverGauge_02_Id_d9e9fe77.lean",
+      "path": "lean/MathMem/OpenProblems/OverlapQuiverGauge/OverlapQuiverGauge_03_Id_d9e9fe77.lean",
+      "agda_path": "agda/MathMem/OpenProblems/OverlapQuiverGauge/OverlapQuiverGauge03IdD9e9fe77.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "amul",
@@ -426,6 +442,8 @@
       "theory": "CorrespondenceConvolution",
       "theorem": "gat_CorrespondenceConvolution_n4_0_9607",
       "path": "lean/MathMem/OpenProblems/CorrespondenceConvolution/CorrespondenceConvolution_01_Id_3c6c48d1.lean",
+      "agda_path": "agda/MathMem/OpenProblems/CorrespondenceConvolution/CorrespondenceConvolution01Id3c6c48d1.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "conv",
@@ -446,6 +464,8 @@
       "theory": "CommutingSquare",
       "theorem": "gat_CommutingSquare_n5_0_9807",
       "path": "lean/MathMem/OpenProblems/CommutingSquare/CommutingSquare_01_Imp_ba730207.lean",
+      "agda_path": "agda/MathMem/OpenProblems/CommutingSquare/CommutingSquare01ImpBa730207.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "eA",
@@ -467,6 +487,8 @@
       "theory": "CommutingSquare",
       "theorem": "gat_CommutingSquare_imp7_5_9811",
       "path": "lean/MathMem/OpenProblems/CommutingSquare/CommutingSquare_02_Imp_897adbd0.lean",
+      "agda_path": "agda/MathMem/OpenProblems/CommutingSquare/CommutingSquare02Imp897adbd0.agda",
+      "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
         "eD",
@@ -484,8 +506,10 @@
     {
       "section": "OpenProblems",
       "theory": "CommutingSquare",
-      "theorem": "gat_CommutingSquare_n2_1_9302",
-      "path": "lean/MathMem/OpenProblems/CommutingSquare/CommutingSquare_03_Id_996b8aed.lean",
+      "theorem": "gat_CommutingSquare_n8_1_10372",
+      "path": "lean/MathMem/OpenProblems/CommutingSquare/CommutingSquare_03_Id_2c5a35f8.lean",
+      "agda_path": "agda/MathMem/OpenProblems/CommutingSquare/CommutingSquare03Id2c5a35f8.agda",
+      "agda_verified": true,
       "distinct_ops": 5,
       "operators": [
         "eA",
@@ -497,17 +521,19 @@
       "is_implicational": false,
       "has_dependent_transport": false,
       "hop_depth": 0,
-      "direct_steps": 9,
-      "inlined_steps": 9,
+      "direct_steps": 13,
+      "inlined_steps": 13,
       "logical_richness": 0,
-      "wave": 23,
-      "goal_lean": "(\u2200 (x0 : S_Alg), (\u2200 (x1 : S_Alg), (\u2200 (x2 : S_Alg), (\u2200 (x3 : S_Alg), (@Eq S_Alg (op_eC (op_mul (op_eA op_one) (op_eA (op_mul (op_mul x0 x1) x2)))) (op_eA (op_eD (op_eA (op_mul (op_eA op_one) (op_mul (op_mul x0 x1) x2))))))))))"
+      "wave": 33,
+      "goal_lean": "(\u2200 (x0 : S_Alg), (\u2200 (x1 : S_Alg), (\u2200 (x2 : S_Alg), (\u2200 (x3 : S_Alg), (@Eq S_Alg (op_eC (op_mul x3 (op_eA (op_mul (op_mul x0 x1) x2)))) (op_eD (op_eA (op_mul x3 (op_mul (op_eA (op_eA (op_mul (op_mul x0 x1) x2))) op_one)))))))))"
     },
     {
       "section": "OpenProblems",
       "theory": "PlanarRotationCapAlgebra",
       "theorem": "gat_PlanarRotationCapAlgebra_n3_0_9703",
       "path": "lean/MathMem/OpenProblems/PlanarRotationCapAlgebra/PlanarRotationCapAlgebra_01_Dep_78b6f814.lean",
+      "agda_path": "agda/MathMem/OpenProblems/PlanarRotationCapAlgebra/PlanarRotationCapAlgebra01Dep78b6f814.agda",
+      "agda_verified": true,
       "distinct_ops": 5,
       "operators": [
         "cup",
@@ -530,6 +556,8 @@
       "theory": "PlanarRotationCapAlgebra",
       "theorem": "gat_PlanarRotationCapAlgebra_n3_1_9703",
       "path": "lean/MathMem/OpenProblems/PlanarRotationCapAlgebra/PlanarRotationCapAlgebra_02_Id_0202fcac.lean",
+      "agda_path": "agda/MathMem/OpenProblems/PlanarRotationCapAlgebra/PlanarRotationCapAlgebra02Id0202fcac.agda",
+      "agda_verified": true,
       "distinct_ops": 5,
       "operators": [
         "cap",
@@ -552,6 +580,8 @@
       "theory": "ReflectionProjectionAlgebra",
       "theorem": "gat_ReflectionProjectionAlgebra_imp4_2_9705",
       "path": "lean/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra_01_Imp_4f3f5e4b.lean",
+      "agda_path": "agda/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra01Imp4f3f5e4b.agda",
+      "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
         "mul",
@@ -571,6 +601,8 @@
       "theory": "ReflectionProjectionAlgebra",
       "theorem": "gat_ReflectionProjectionAlgebra_n3_1_9404",
       "path": "lean/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra_02_Id_4e5e3610.lean",
+      "agda_path": "agda/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra02Id4e5e3610.agda",
+      "agda_verified": true,
       "distinct_ops": 6,
       "operators": [
         "e1",
@@ -594,6 +626,8 @@
       "theory": "ReflectionProjectionAlgebra",
       "theorem": "gat_ReflectionProjectionAlgebra_n2_1_9403",
       "path": "lean/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra_03_Id_70c3c883.lean",
+      "agda_path": "agda/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra03Id70c3c883.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "mul",
@@ -614,6 +648,8 @@
       "theory": "ReflectionProjectionAlgebra",
       "theorem": "gat_ReflectionProjectionAlgebra_n3_0_9703",
       "path": "lean/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra_04_Id_27cbd9d5.lean",
+      "agda_path": "agda/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra04Id27cbd9d5.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "inc",
@@ -634,6 +670,8 @@
       "theory": "OAI_ConePicture_Data",
       "theorem": "gat_OAI_ConePicture_Data_w25_0",
       "path": "lean/MathMem/ExternalMath/OAI_ConePicture_Data/OAI_ConePicture_Data_01_Id_98e5a870.lean",
+      "agda_path": "agda/MathMem/ExternalMath/OAIConePictureData/OAIConePictureData01Id98e5a870.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "dart",
@@ -655,6 +693,8 @@
       "theory": "OAI_ModuleWitness",
       "theorem": "gat_OAI_ModuleWitness_w25_0",
       "path": "lean/MathMem/ExternalMath/OAI_ModuleWitness/OAI_ModuleWitness_01_Id_4cd998e6.lean",
+      "agda_path": "agda/MathMem/ExternalMath/OAIModuleWitness/OAIModuleWitness01Id4cd998e6.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "d",
@@ -675,6 +715,8 @@
       "theory": "OAI_PictureChains_Lift",
       "theorem": "gat_OAI_PictureChains_Lift_w25_1",
       "path": "lean/MathMem/ExternalMath/OAI_PictureChains_Lift/OAI_PictureChains_Lift_01_Id_50ac993e.lean",
+      "agda_path": "agda/MathMem/ExternalMath/OAIPictureChainsLift/OAIPictureChainsLift01Id50ac993e.agda",
+      "agda_verified": true,
       "distinct_ops": 7,
       "operators": [
         "dart",
@@ -699,6 +741,8 @@
       "theory": "GitHub_openai_math",
       "theorem": "gat_GitHub_openai_math_imp7_2_9812",
       "path": "lean/MathMem/ExternalMath/GitHub_openai_math/GitHub_openai_math_01_Imp_08701305.lean",
+      "agda_path": "agda/MathMem/ExternalMath/GitHubOpenaiMath/GitHubOpenaiMath01Imp08701305.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "complement",
@@ -719,6 +763,8 @@
       "theory": "GitHub_openai_math",
       "theorem": "gat_GitHub_openai_math_n2_1_9403",
       "path": "lean/MathMem/ExternalMath/GitHub_openai_math/GitHub_openai_math_02_Id_e0051de4.lean",
+      "agda_path": "agda/MathMem/ExternalMath/GitHubOpenaiMath/GitHubOpenaiMath02IdE0051de4.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "complement",
@@ -740,6 +786,8 @@
       "theory": "Mathlib_Group",
       "theorem": "gat_Mathlib_Group_n4_0_9705",
       "path": "lean/MathMem/ExternalMath/Mathlib_Group/Mathlib_Group_01_Imp_0d78b768.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibGroup/MathlibGroup01Imp0d78b768.agda",
+      "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
         "inv",
@@ -759,6 +807,8 @@
       "theory": "Mathlib_Group",
       "theorem": "gat_Mathlib_Group_imp3_5_9703",
       "path": "lean/MathMem/ExternalMath/Mathlib_Group/Mathlib_Group_02_Imp_9afc8493.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibGroup/MathlibGroup02Imp9afc8493.agda",
+      "agda_verified": true,
       "distinct_ops": 1,
       "operators": [
         "inv"
@@ -777,6 +827,8 @@
       "theory": "Mathlib_Group",
       "theorem": "gat_Mathlib_Group_n3_3_9703",
       "path": "lean/MathMem/ExternalMath/Mathlib_Group/Mathlib_Group_03_Id_ab97df22.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibGroup/MathlibGroup03IdAb97df22.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "inv",
@@ -797,6 +849,8 @@
       "theory": "Mathlib_Group",
       "theorem": "gat_Mathlib_Group_n3_4_9903",
       "path": "lean/MathMem/ExternalMath/Mathlib_Group/Mathlib_Group_04_Id_ae5bc9eb.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibGroup/MathlibGroup04IdAe5bc9eb.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "inv",
@@ -817,6 +871,8 @@
       "theory": "Mathlib_Group",
       "theorem": "gat_Mathlib_Group_n2_0_9403",
       "path": "lean/MathMem/ExternalMath/Mathlib_Group/Mathlib_Group_05_Id_9b3859c5.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibGroup/MathlibGroup05Id9b3859c5.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "inv",
@@ -837,6 +893,8 @@
       "theory": "Mathlib_HasDistribNeg",
       "theorem": "gat_Mathlib_HasDistribNeg_imp7_2_9812",
       "path": "lean/MathMem/ExternalMath/Mathlib_HasDistribNeg/Mathlib_HasDistribNeg_01_Imp_b438d885.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibHasDistribNeg/MathlibHasDistribNeg01ImpB438d885.agda",
+      "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
         "mul",
@@ -856,6 +914,8 @@
       "theory": "Mathlib_HasDistribNeg",
       "theorem": "gat_Mathlib_HasDistribNeg_n8_0_10015",
       "path": "lean/MathMem/ExternalMath/Mathlib_HasDistribNeg/Mathlib_HasDistribNeg_02_Id_cb3e7151.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibHasDistribNeg/MathlibHasDistribNeg02IdCb3e7151.agda",
+      "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
         "mul",
@@ -875,6 +935,8 @@
       "theory": "Mathlib_LeftDistribClass",
       "theorem": "gat_Mathlib_LeftDistribClass_n2_0_9703",
       "path": "lean/MathMem/ExternalMath/Mathlib_LeftDistribClass/Mathlib_LeftDistribClass_01_Imp_fb81e00e.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibLeftDistribClass/MathlibLeftDistribClass01ImpFb81e00e.agda",
+      "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
         "add",
@@ -894,6 +956,8 @@
       "theory": "Mathlib_MulZeroClass",
       "theorem": "gat_Mathlib_MulZeroClass_w25_1",
       "path": "lean/MathMem/ExternalMath/Mathlib_MulZeroClass/Mathlib_MulZeroClass_01_Id_77c81c1a.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibMulZeroClass/MathlibMulZeroClass01Id77c81c1a.agda",
+      "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
         "mul",
@@ -913,6 +977,8 @@
       "theory": "Mathlib_RightDistribClass",
       "theorem": "gat_Mathlib_RightDistribClass_imp7_2_10016",
       "path": "lean/MathMem/ExternalMath/Mathlib_RightDistribClass/Mathlib_RightDistribClass_01_Imp_0c654361.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibRightDistribClass/MathlibRightDistribClass01Imp0c654361.agda",
+      "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
         "add",
@@ -932,6 +998,8 @@
       "theory": "OrganismWiringAlgebra",
       "theorem": "gat_OrganismWiringAlgebra_imp7_2_9811",
       "path": "lean/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra_01_Imp_367b6f5b.lean",
+      "agda_path": "agda/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra01Imp367b6f5b.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "loop",
@@ -952,6 +1020,8 @@
       "theory": "OrganismWiringAlgebra",
       "theorem": "gat_OrganismWiringAlgebra_n5_1_9808",
       "path": "lean/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra_02_Id_3ba39e03.lean",
+      "agda_path": "agda/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra02Id3ba39e03.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "id",
@@ -972,6 +1042,8 @@
       "theory": "OrganismWiringAlgebra",
       "theorem": "gat_OrganismWiringAlgebra_n5_3_9807",
       "path": "lean/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra_03_Id_c04b1ca9.lean",
+      "agda_path": "agda/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra03IdC04b1ca9.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "id",
@@ -993,6 +1065,8 @@
       "theory": "Rezk_completion",
       "theorem": "gat_MathMem_Rezk_completion_n5_0_9607",
       "path": "lean/MathMem/GeneralAlgebra/Rezk_completion/Rezk_completion_01_Dep_6e4d9a14.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/RezkCompletion/RezkCompletion01Dep6e4d9a14.agda",
+      "agda_verified": true,
       "distinct_ops": 6,
       "operators": [
         "idtoiso",
@@ -1016,6 +1090,8 @@
       "theory": "Rezk_completion",
       "theorem": "gat_MathMem_Rezk_completion_n4_0_9606",
       "path": "lean/MathMem/GeneralAlgebra/Rezk_completion/Rezk_completion_02_Dep_9712558b.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/RezkCompletion/RezkCompletion02Dep9712558b.agda",
+      "agda_verified": true,
       "distinct_ops": 6,
       "operators": [
         "idtoiso",
@@ -1039,6 +1115,8 @@
       "theory": "differential_forms_on",
       "theorem": "gat_MathMem_differential_forms_on__n1_0_9606",
       "path": "lean/MathMem/GeneralAlgebra/differential_forms_on/differential_forms_on_01_Dep_2781794d.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/DifferentialFormsOn/DifferentialFormsOn01Dep2781794d.agda",
+      "agda_verified": true,
       "distinct_ops": 6,
       "operators": [
         "K",
@@ -1062,6 +1140,8 @@
       "theory": "Hopf_Algebra_Quantum",
       "theorem": "gat_HCT_Hopf_Algebra_Quantum_imp3_2_9904",
       "path": "lean/MathMem/GeneralAlgebra/Hopf_Algebra_Quantum/Hopf_Algebra_Quantum_01_Imp_1f0bb014.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/HopfAlgebraQuantum/HopfAlgebraQuantum01Imp1f0bb014.agda",
+      "agda_verified": true,
       "distinct_ops": 5,
       "operators": [
         "S",
@@ -1084,6 +1164,8 @@
       "theory": "Hopf_Algebra_Quantum",
       "theorem": "gat_HCT_Hopf_Algebra_Quantum_imp3_2_9404",
       "path": "lean/MathMem/GeneralAlgebra/Hopf_Algebra_Quantum/Hopf_Algebra_Quantum_02_Imp_bd0515b3.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/HopfAlgebraQuantum/HopfAlgebraQuantum02ImpBd0515b3.agda",
+      "agda_verified": true,
       "distinct_ops": 5,
       "operators": [
         "S",
@@ -1106,6 +1188,8 @@
       "theory": "Modular_Form",
       "theorem": "gat_Breadth_Modular_Form_imp7_2_9812",
       "path": "lean/MathMem/GeneralAlgebra/Modular_Form/Modular_Form_01_Imp_254332be.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/ModularForm/ModularForm01Imp254332be.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "cmul",
@@ -1127,6 +1211,8 @@
       "theory": "Modular_Form",
       "theorem": "gat_Breadth_Modular_Form_n3_1_9904",
       "path": "lean/MathMem/GeneralAlgebra/Modular_Form/Modular_Form_02_Id_970dbc86.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/ModularForm/ModularForm02Id970dbc86.agda",
+      "agda_verified": true,
       "distinct_ops": 6,
       "operators": [
         "act",
@@ -1150,6 +1236,8 @@
       "theory": "Yang_Baxter_Braiding",
       "theorem": "gat_HCT_Yang_Baxter_Braiding_imp7_2_9811",
       "path": "lean/MathMem/GeneralAlgebra/Yang_Baxter_Braiding/Yang_Baxter_Braiding_01_Imp_af4414cd.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/YangBaxterBraiding/YangBaxterBraiding01ImpAf4414cd.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "R1",
@@ -1171,6 +1259,8 @@
       "theory": "Yang_Baxter_Braiding",
       "theorem": "gat_HCT_Yang_Baxter_Braiding_n3_1_9404",
       "path": "lean/MathMem/GeneralAlgebra/Yang_Baxter_Braiding/Yang_Baxter_Braiding_02_Id_aba8ac8c.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/YangBaxterBraiding/YangBaxterBraiding02IdAba8ac8c.agda",
+      "agda_verified": true,
       "distinct_ops": 5,
       "operators": [
         "R1",
@@ -1193,6 +1283,8 @@
       "theory": "locally_constant_sheaf",
       "theorem": "gat_MathMem_locally_constant_sheaf_n5_0_9607",
       "path": "lean/MathMem/GeneralAlgebra/locally_constant_sheaf/locally_constant_sheaf_01_Dep_24374a6a.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/LocallyConstantSheaf/LocallyConstantSheaf01Dep24374a6a.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "fib",
@@ -1214,6 +1306,8 @@
       "theory": "additive_comonad",
       "theorem": "gat_MathMem_additive_comonad_n3_0_9903",
       "path": "lean/MathMem/GeneralAlgebra/additive_comonad/additive_comonad_01_Dep_4dca4607.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/AdditiveComonad/AdditiveComonad01Dep4dca4607.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "D",
@@ -1234,6 +1328,8 @@
       "theory": "homological_functor",
       "theorem": "gat_MathMem_homological_functor_imp7_5_9811",
       "path": "lean/MathMem/GeneralAlgebra/homological_functor/homological_functor_01_Imp_1312f264.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/HomologicalFunctor/HomologicalFunctor01Imp1312f264.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "F",
@@ -1254,6 +1350,8 @@
       "theory": "homological_functor",
       "theorem": "gat_MathMem_homological_functor_n1_0_9606",
       "path": "lean/MathMem/GeneralAlgebra/homological_functor/homological_functor_02_Dep_367c3ec4.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/HomologicalFunctor/HomologicalFunctor02Dep367c3ec4.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "F",
@@ -1275,6 +1373,8 @@
       "theory": "elementary_infinity_1_topos",
       "theorem": "gat_MathMem_elementary__infinity_1_n1_0_9303",
       "path": "lean/MathMem/GeneralAlgebra/elementary_infinity_1_topos/elementary_infinity_1_topos_01_Imp_b4860a46.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/ElementaryInfinity1Topos/ElementaryInfinity1Topos01ImpB4860a46.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "exp",
@@ -1295,6 +1395,8 @@
       "theory": "Elliptic_PDE",
       "theorem": "gat_Breadth_Elliptic_PDE_imp8_2_10016",
       "path": "lean/MathMem/GeneralAlgebra/Elliptic_PDE/Elliptic_PDE_01_Imp_32aa37eb.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/EllipticPDE/EllipticPDE01Imp32aa37eb.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "div",
@@ -1315,6 +1417,8 @@
       "theory": "Elliptic_PDE",
       "theorem": "gat_Breadth_Elliptic_PDE_n3_3_9904",
       "path": "lean/MathMem/GeneralAlgebra/Elliptic_PDE/Elliptic_PDE_02_Id_6dd460f2.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/EllipticPDE/EllipticPDE02Id6dd460f2.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "div",
@@ -1336,6 +1440,8 @@
       "theory": "vector_space",
       "theorem": "gat_MathMem_vector_space_imp7_2_9811",
       "path": "lean/MathMem/GeneralAlgebra/vector_space/vector_space_01_Imp_d58f0f53.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/VectorSpace/VectorSpace01ImpD58f0f53.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "kadd",
@@ -1356,6 +1462,8 @@
       "theory": "vector_space",
       "theorem": "gat_MathMem_vector_space_n3_0_9903",
       "path": "lean/MathMem/GeneralAlgebra/vector_space/vector_space_02_Id_33d60fef.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/VectorSpace/VectorSpace02Id33d60fef.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "k0",
@@ -1377,6 +1485,8 @@
       "theory": "continuous_category",
       "theorem": "gat_MathMem_continuous_category_imp7_2_9811",
       "path": "lean/MathMem/GeneralAlgebra/continuous_category/continuous_category_01_Imp_74fd4221.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/ContinuousCategory/ContinuousCategory01Imp74fd4221.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "L",
@@ -1397,6 +1507,8 @@
       "theory": "continuous_category",
       "theorem": "gat_MathMem_continuous_category_imp4_2_9606",
       "path": "lean/MathMem/GeneralAlgebra/continuous_category/continuous_category_02_Imp_d4b83de1.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/ContinuousCategory/ContinuousCategory02ImpD4b83de1.agda",
+      "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
         "L",
@@ -1416,6 +1528,8 @@
       "theory": "braided_infinity_group",
       "theorem": "gat_MathMem_braided_infinity_group_imp3_5_9304",
       "path": "lean/MathMem/GeneralAlgebra/braided_infinity_group/braided_infinity_group_01_Imp_f13c332e.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/BraidedInfinityGroup/BraidedInfinityGroup01ImpF13c332e.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "e",
@@ -1436,6 +1550,8 @@
       "theory": "braided_infinity_group",
       "theorem": "gat_MathMem_braided_infinity_group_n3_1_9704",
       "path": "lean/MathMem/GeneralAlgebra/braided_infinity_group/braided_infinity_group_02_Id_0f743780.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/BraidedInfinityGroup/BraidedInfinityGroup02Id0f743780.agda",
+      "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
         "e",
@@ -1455,6 +1571,8 @@
       "theory": "nLab_propositions_as_types",
       "theorem": "gat_nLab_propositions_as_types_imp8_2_10015",
       "path": "lean/MathMem/GeneralAlgebra/nLab_propositions_as_types/nLab_propositions_as_types_01_Imp_80e1b564.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/NLabPropositionsAsTypes/NLabPropositionsAsTypes01Imp80e1b564.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "implies",
@@ -1475,6 +1593,8 @@
       "theory": "nLab_propositions_as_types",
       "theorem": "gat_nLab_propositions_as_types_n5_0_9607",
       "path": "lean/MathMem/GeneralAlgebra/nLab_propositions_as_types/nLab_propositions_as_types_02_Id_b0114de8.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/NLabPropositionsAsTypes/NLabPropositionsAsTypes02IdB0114de8.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "false",
@@ -1496,6 +1616,8 @@
       "theory": "commutative_ring",
       "theorem": "gat_MathMem_commutative_ring_n7_3_9812",
       "path": "lean/MathMem/GeneralAlgebra/commutative_ring/commutative_ring_01_Imp_d4ceb6df.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/CommutativeRing/CommutativeRing01ImpD4ceb6df.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "add",
@@ -1516,6 +1638,8 @@
       "theory": "commutative_ring",
       "theorem": "gat_MathMem_commutative_ring_n3_0_9904",
       "path": "lean/MathMem/GeneralAlgebra/commutative_ring/commutative_ring_02_Id_86e9b462.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/CommutativeRing/CommutativeRing02Id86e9b462.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "add",
@@ -1537,6 +1661,8 @@
       "theory": "ring",
       "theorem": "gat_MathMem_ring_imp7_2_9811",
       "path": "lean/MathMem/GeneralAlgebra/ring/ring_01_Imp_8b6a4030.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/Ring/Ring01Imp8b6a4030.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "add",
@@ -1557,6 +1683,8 @@
       "theory": "ring",
       "theorem": "gat_MathMem_ring_imp4_2_9705",
       "path": "lean/MathMem/GeneralAlgebra/ring/ring_02_Imp_b7792ad2.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/Ring/Ring02ImpB7792ad2.agda",
+      "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
         "add",
@@ -1576,6 +1704,8 @@
       "theory": "stable_homotopy_category",
       "theorem": "gat_MathMem_stable_homotopy_catego_n2_0_9501",
       "path": "lean/MathMem/GeneralAlgebra/stable_homotopy_category/stable_homotopy_category_01_Imp_120675c3.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/StableHomotopyCategory/StableHomotopyCategory01Imp120675c3.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "loop",
@@ -1596,6 +1726,8 @@
       "theory": "field",
       "theorem": "gat_MathMem_field_imp7_2_9812",
       "path": "lean/MathMem/GeneralAlgebra/field/field_01_Imp_b3675767.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/Field/Field01ImpB3675767.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "inv",
@@ -1616,6 +1748,8 @@
       "theory": "field",
       "theorem": "gat_MathMem_field_n4_1_9705",
       "path": "lean/MathMem/GeneralAlgebra/field/field_02_Id_c1468326.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/Field/Field02IdC1468326.agda",
+      "agda_verified": true,
       "distinct_ops": 5,
       "operators": [
         "add",
@@ -1638,6 +1772,8 @@
       "theory": "nLab_predicate",
       "theorem": "gat_nLab_predicate_imp6_2_9812",
       "path": "lean/MathMem/GeneralAlgebra/nLab_predicate/nLab_predicate_01_Imp_3ae93fc9.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/NLabPredicate/NLabPredicate01Imp3ae93fc9.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "and",
@@ -1658,6 +1794,8 @@
       "theory": "nLab_predicate",
       "theorem": "gat_nLab_predicate_n2_0_9303",
       "path": "lean/MathMem/GeneralAlgebra/nLab_predicate/nLab_predicate_02_Id_76ccb40f.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/NLabPredicate/NLabPredicate02Id76ccb40f.agda",
+      "agda_verified": true,
       "distinct_ops": 5,
       "operators": [
         "and",
@@ -1680,6 +1818,8 @@
       "theory": "homological_quantum_fi",
       "theorem": "gat_MathMem_homological_quantum_fi_n7_0_9812",
       "path": "lean/MathMem/GeneralAlgebra/homological_quantum_fi/homological_quantum_fi_01_Imp_6cd148e4.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/HomologicalQuantumFi/HomologicalQuantumFi01Imp6cd148e4.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "fo",
@@ -1700,6 +1840,8 @@
       "theory": "homological_quantum_fi",
       "theorem": "gat_MathMem_homological_quantum_fi_n1_0_9904",
       "path": "lean/MathMem/GeneralAlgebra/homological_quantum_fi/homological_quantum_fi_02_Dep_27605414.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/HomologicalQuantumFi/HomologicalQuantumFi02Dep27605414.agda",
+      "agda_verified": true,
       "distinct_ops": 7,
       "operators": [
         "compD",
@@ -1724,6 +1866,8 @@
       "theory": "additive_functor",
       "theorem": "gat_MathMem_additive_functor_n3_0_9404",
       "path": "lean/MathMem/GeneralAlgebra/additive_functor/additive_functor_01_Imp_6da4c6a3.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/AdditiveFunctor/AdditiveFunctor01Imp6da4c6a3.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "F",
@@ -1744,6 +1888,8 @@
       "theory": "additive_functor",
       "theorem": "gat_MathMem_additive_functor_n1_1_9404",
       "path": "lean/MathMem/GeneralAlgebra/additive_functor/additive_functor_02_Dep_4cdcfe66.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/AdditiveFunctor/AdditiveFunctor02Dep4cdcfe66.agda",
+      "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
         "F",
@@ -1765,6 +1911,8 @@
       "theory": "category_of_presheaves",
       "theorem": "gat_MathMem_category_of_presheaves_n4_0_9812",
       "path": "lean/MathMem/GeneralAlgebra/category_of_presheaves/category_of_presheaves_01_Dep_b956472c.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/CategoryOfPresheaves/CategoryOfPresheaves01DepB956472c.agda",
+      "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
         "y",
@@ -1783,8 +1931,10 @@
     {
       "section": "GeneralAlgebra",
       "theory": "oplax_monoidal_functor",
-      "theorem": "gat_MathMem_oplax_monoidal_functor_n2_0_9303",
+      "theorem": "gat_MathMem_oplax_monoidal_functor_n1_0_10269",
       "path": "lean/MathMem/GeneralAlgebra/oplax_monoidal_functor/oplax_monoidal_functor_01_Imp_d0ae13bd.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/OplaxMonoidalFunctor/OplaxMonoidalFunctor01ImpD0ae13bd.agda",
+      "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
         "F",
@@ -1796,7 +1946,7 @@
       "direct_steps": 7,
       "inlined_steps": 31,
       "logical_richness": 2,
-      "wave": 23,
+      "wave": 32,
       "goal_lean": "(\u2200 (x0 : S_C), (\u2200 (x1 : S_C), (\u2200 (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))), (\u2200 (x3 : S_C), (\u2200 (x4 : S_C), (@Eq S_D (op_F (op_tC x4 (op_tC x3 (op_tC x1 x0)))) (op_F (op_tC x4 (op_tC x3 (op_tC x0 x1))))))))))"
     },
     {
@@ -1804,6 +1954,8 @@
       "theory": "oplax_monoidal_functor",
       "theorem": "gat_MathMem_oplax_monoidal_functor_n1_0_9606",
       "path": "lean/MathMem/GeneralAlgebra/oplax_monoidal_functor/oplax_monoidal_functor_02_Dep_cc409203.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/OplaxMonoidalFunctor/OplaxMonoidalFunctor02DepCc409203.agda",
+      "agda_verified": true,
       "distinct_ops": 13,
       "operators": [
         "Delta",

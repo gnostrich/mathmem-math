@@ -1,11 +1,11 @@
 /-
   MathMem Formal Archive — GeneralAlgebra / oplax_monoidal_functor
-  Theorem:      gat_MathMem_oplax_monoidal_functor_n2_0_9303
+  Theorem:      gat_MathMem_oplax_monoidal_functor_n1_0_10269
   Properties:   implicational (∀/→), multi-hop / helper
   Operators:    F, tC (2 distinct)
   Proof depth:  31 inlined steps (7 direct, 3 lemma hop(s))
   Verifier:     Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release) (standalone, complete kernel proof)
-  Source wave:  Wave 23
+  Source wave:  Wave 32
 -/
 axiom S_C : Type
 axiom S_D : Type
@@ -35,8 +35,10 @@ axiom law_0 : (∀ (x0 : S_C), (∀ (x1 : S_C), (∀ (x2 : S_C), (∀ (x3 : (S_H
 axiom law_5 : (∀ (x0 : S_C), (@Eq (S_HD (op_F (op_tC x0 op_IC)) (op_F x0)) (op_cD (op_F (op_tC x0 op_IC)) (op_tD (op_F x0) op_ID) (op_F x0) (op_cD (op_F (op_tC x0 op_IC)) (op_tD (op_F x0) (op_F op_IC)) (op_tD (op_F x0) op_ID) (op_Delta x0 op_IC) (op_tfD (op_F x0) (op_F x0) (op_F op_IC) op_ID (op_idD (op_F x0)) op_eps)) (op_rD (op_F x0))) (op_Ff (op_tC x0 op_IC) x0 (op_rC x0))))
 theorem gat_MathMem_oplax_monoidal_functor_imp2_2_7102 : (∀ (x0 : S_C), (∀ (x1 : S_C), (∀ (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))), (∀ (x3 : S_C), (∀ (x4 : S_C), (@Eq S_C (op_tC x4 (op_tC x3 (op_tC x0 x1))) (op_tC x4 (op_tC x3 (op_tC x1 x0))))))))) := (fun (x0 : S_C) => (fun (x1 : S_C) => (fun (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))) => (fun (x3 : S_C) => (fun (x4 : S_C) => (@congrArg S_C S_C (op_tC x3 (op_tC x0 x1)) (op_tC x3 (op_tC x1 x0)) (op_tC x4) (@congrArg S_C S_C (op_tC x0 x1) (op_tC x1 x0) (op_tC x3) x2)))))))
 theorem gat_MathMem_oplax_monoidal_functor_n3_0_7103 : (∀ (x0 : S_C), (∀ (x1 : S_C), (∀ (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))), (∀ (x3 : S_C), (∀ (x4 : S_C), (@Eq S_D (op_F (op_tC x4 (op_tC x3 (op_tC x0 x1)))) (op_F (op_tC x4 (op_tC x3 (op_tC x1 x0)))))))))) := (fun (x0 : S_C) => (fun (x1 : S_C) => (fun (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))) => (fun (x3 : S_C) => (fun (x4 : S_C) => (@congrArg S_C S_D (op_tC x4 (op_tC x3 (op_tC x0 x1))) (op_tC x4 (op_tC x3 (op_tC x1 x0))) op_F (gat_MathMem_oplax_monoidal_functor_imp2_2_7102 x0 x1 x2 x3 x4)))))))
+theorem gat_MathMem_oplax_monoidal_functor_n3_0_9404 : (∀ (x0 : S_C), (∀ (x1 : S_C), (∀ (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))), (∀ (x3 : S_C), (∀ (x4 : S_C), (@Eq S_D (op_F (op_tC x4 (op_tC x3 (op_tC x0 x1)))) (op_F (op_tC x4 (op_tC x3 (op_tC x1 x0)))))))))) := (fun (x0 : S_C) => (fun (x1 : S_C) => (fun (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))) => (fun (x3 : S_C) => (fun (x4 : S_C) => (gat_MathMem_oplax_monoidal_functor_n3_0_7103 x0 x1 x2 x3 x4))))))
 theorem gat_MathMem_oplax_monoidal_functor_n2_1_7104 : (∀ (x0 : S_C), (∀ (x1 : S_C), (∀ (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))), (∀ (x3 : S_C), (∀ (x4 : S_C), (@Eq S_D (op_F (op_tC x4 (op_tC x3 (op_tC x1 x0)))) (op_F (op_tC x4 (op_tC x3 (op_tC x0 x1)))))))))) := (fun (x0 : S_C) => (fun (x1 : S_C) => (fun (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))) => (fun (x3 : S_C) => (fun (x4 : S_C) => (gat_MathMem_oplax_monoidal_functor_n3_0_7103 x1 x0 (@Eq.symm S_C (op_tC x0 x1) (op_tC x1 x0) x2) x3 x4))))))
+theorem gat_MathMem_oplax_monoidal_functor_n2_0_9303 : (∀ (x0 : S_C), (∀ (x1 : S_C), (∀ (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))), (∀ (x3 : S_C), (∀ (x4 : S_C), (@Eq S_D (op_F (op_tC x4 (op_tC x3 (op_tC x1 x0)))) (op_F (op_tC x4 (op_tC x3 (op_tC x0 x1)))))))))) := (fun (x0 : S_C) => (fun (x1 : S_C) => (fun (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))) => (fun (x3 : S_C) => (fun (x4 : S_C) => (gat_MathMem_oplax_monoidal_functor_n2_1_7104 x0 x1 x2 x3 x4))))))
 theorem gat_MathMem_oplax_monoidal_functor_n3_0_7303 : (∀ (x0 : S_C), (∀ (x1 : S_C), (∀ (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))), (∀ (x3 : S_C), (∀ (x4 : S_C), (@Eq S_D (op_F (op_tC x4 (op_tC x3 (op_tC x0 x1)))) (op_F (op_tC x4 (op_tC x3 (op_tC x1 x0)))))))))) := (fun (x0 : S_C) => (fun (x1 : S_C) => (fun (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))) => (fun (x3 : S_C) => (fun (x4 : S_C) => (@congrArg S_C S_D (op_tC x4 (op_tC x3 (op_tC x0 x1))) (op_tC x4 (op_tC x3 (op_tC x1 x0))) op_F (gat_MathMem_oplax_monoidal_functor_imp2_2_7102 x0 x1 x2 x3 x4)))))))
 
-theorem gat_MathMem_oplax_monoidal_functor_n2_0_9303 : (∀ (x0 : S_C), (∀ (x1 : S_C), (∀ (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))), (∀ (x3 : S_C), (∀ (x4 : S_C), (@Eq S_D (op_F (op_tC x4 (op_tC x3 (op_tC x1 x0)))) (op_F (op_tC x4 (op_tC x3 (op_tC x0 x1)))))))))) :=
+theorem gat_MathMem_oplax_monoidal_functor_n1_0_10269 : (∀ (x0 : S_C), (∀ (x1 : S_C), (∀ (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))), (∀ (x3 : S_C), (∀ (x4 : S_C), (@Eq S_D (op_F (op_tC x4 (op_tC x3 (op_tC x1 x0)))) (op_F (op_tC x4 (op_tC x3 (op_tC x0 x1)))))))))) :=
   (fun (x0 : S_C) => (fun (x1 : S_C) => (fun (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))) => (fun (x3 : S_C) => (fun (x4 : S_C) => (gat_MathMem_oplax_monoidal_functor_n2_1_7104 x0 x1 x2 x3 x4))))))
