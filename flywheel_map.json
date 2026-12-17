@@ -36,7 +36,18 @@
     "GeneralAlgebra/elementary_infinity_1_topos": "ddc98846-2335-45bc-90a3-194a944efb0c",
     "GeneralAlgebra/Elliptic_PDE": "3e1ab5e3-aec5-4ee8-8c8c-68c0bdb7de8b",
     "GeneralAlgebra/vector_space": "612b959d-27ab-4aee-8003-b098e510aa37",
-    "GeneralAlgebra/continuous_category": "e9380467-252c-424c-b63b-4d3142f37ba0"
+    "GeneralAlgebra/continuous_category": "e9380467-252c-424c-b63b-4d3142f37ba0",
+    "ExternalMath/OAI_InversePair": "5a811a34-2224-42de-a400-6c0ac2b400ac",
+    "ExternalMath/OAI_NullSquare": "3a5a511a-4aab-44c2-8055-6a5c82a5c37c",
+    "ExternalMath/Mathlib_Bialgebra": "9e0cbafe-f792-4ced-bd97-d67c080f3d17",
+    "ExternalMath/Mathlib_Category": "111c3496-e543-44f8-bbc7-00bf34f86198",
+    "ExternalMath/Mathlib_Functor": "1f6c6b4c-fa59-4d57-b766-cb899f3b8760",
+    "ExternalMath/Mathlib_LieModule": "9e4ccfe9-9302-4741-9c4d-282060db2af5",
+    "ExternalMath/Mathlib_LieRing": "b7a42e58-e4b7-47f8-8be2-9a0cebb8efdc",
+    "ExternalMath/Mathlib_LieRingModule": "6a5881d6-3555-40e6-ba3b-f4b24c81288e",
+    "ExternalMath/FW_OAI_OrientedKernel": "24793ca2-2374-4413-887b-f628bf3eeead",
+    "GeneralAlgebra/Dugger_s_theorem": "5f86d406-bc51-4bc1-894b-fbc4447934e7",
+    "GeneralAlgebra/additive_functor": "ea40aa05-ecd7-46a9-88c2-0f11ed2263eb"
   },
   "uploaded_files": {
     "OpenProblems/FiniteDepthCommutingSquare": [
@@ -45,12 +56,17 @@
       "FiniteDepthCommutingSquare_03_Id_99d88630.lean",
       "FiniteDepthCommutingSquare_04_Id_f2a9d45c.lean",
       "FiniteDepthCommutingSquare_05_Id_4ac068f6.lean",
-      "FiniteDepthCommutingSquare_06_Id_7270babc.lean"
+      "FiniteDepthCommutingSquare_06_Id_7270babc.lean",
+      "FiniteDepthCommutingSquare_02_Id_4ded2eff.lean",
+      "FiniteDepthCommutingSquare_03_Id_8c816574.lean"
     ],
     "OpenProblems/DepthObstruction": [
       "DepthObstruction_01_Dep_9cd8fda9.lean",
       "DepthObstruction_02_Id_5d93dd89.lean",
-      "DepthObstruction_03_Id_0d281dce.lean"
+      "DepthObstruction_03_Id_0d281dce.lean",
+      "DepthObstruction_02_Dep_498d968d.lean",
+      "DepthObstruction_03_Id_5d93dd89.lean",
+      "DepthObstruction_04_Id_0d281dce.lean"
     ],
     "OpenProblems/IntersectingCommutingSquares": [
       "IntersectingCommutingSquares_01_Imp_060c1b9c.lean",
@@ -59,11 +75,19 @@
       "IntersectingCommutingSquares_04_Id_63cf2f5a.lean",
       "IntersectingCommutingSquares_05_Id_1bc7c8ef.lean",
       "IntersectingCommutingSquares_06_Id_7e28c11e.lean",
-      "IntersectingCommutingSquares_07_Id_e1ce4642.lean"
+      "IntersectingCommutingSquares_07_Id_e1ce4642.lean",
+      "IntersectingCommutingSquares_03_Id_3ef6f343.lean",
+      "IntersectingCommutingSquares_04_Id_aa8940b1.lean",
+      "IntersectingCommutingSquares_05_Id_63cf2f5a.lean",
+      "IntersectingCommutingSquares_06_Id_1bc7c8ef.lean",
+      "IntersectingCommutingSquares_07_Id_7e28c11e.lean",
+      "IntersectingCommutingSquares_08_Id_e1ce4642.lean"
     ],
     "OpenProblems/OverlapQuiverGauge": [
       "OverlapQuiverGauge_01_Id_db7c4926.lean",
-      "OverlapQuiverGauge_02_Id_d9e9fe77.lean"
+      "OverlapQuiverGauge_02_Id_d9e9fe77.lean",
+      "OverlapQuiverGauge_02_Id_1e66a67b.lean",
+      "OverlapQuiverGauge_03_Id_d9e9fe77.lean"
     ],
     "OpenProblems/CorrespondenceConvolution": [
       "CorrespondenceConvolution_01_Id_3c6c48d1.lean"
@@ -71,7 +95,8 @@
     "OpenProblems/CommutingSquare": [
       "CommutingSquare_01_Imp_ba730207.lean",
       "CommutingSquare_02_Imp_897adbd0.lean",
-      "CommutingSquare_03_Id_996b8aed.lean"
+      "CommutingSquare_03_Id_996b8aed.lean",
+      "CommutingSquare_03_Id_2c5a35f8.lean"
     ],
     "OpenProblems/PlanarRotationCapAlgebra": [
       "PlanarRotationCapAlgebra_01_Dep_78b6f814.lean",
@@ -81,10 +106,14 @@
       "ReflectionProjectionAlgebra_01_Imp_4f3f5e4b.lean",
       "ReflectionProjectionAlgebra_02_Id_4e5e3610.lean",
       "ReflectionProjectionAlgebra_03_Id_70c3c883.lean",
-      "ReflectionProjectionAlgebra_04_Id_27cbd9d5.lean"
+      "ReflectionProjectionAlgebra_04_Id_27cbd9d5.lean",
+      "ReflectionProjectionAlgebra_01_Imp_c81bae6c.lean",
+      "ReflectionProjectionAlgebra_03_Id_300f2f33.lean"
     ],
     "ExternalMath/OAI_ConePicture_Data": [
-      "OAI_ConePicture_Data_01_Id_98e5a870.lean"
+      "OAI_ConePicture_Data_01_Id_98e5a870.lean",
+      "OAI_ConePicture_Data_01_Id_9bc8cfad.lean",
+      "OAI_ConePicture_Data_02_Id_45ff1784.lean"
     ],
     "ExternalMath/OAI_ModuleWitness": [
       "OAI_ModuleWitness_01_Id_4cd998e6.lean"
@@ -111,7 +140,8 @@
       "Mathlib_LeftDistribClass_01_Imp_fb81e00e.lean"
     ],
     "ExternalMath/Mathlib_MulZeroClass": [
-      "Mathlib_MulZeroClass_01_Id_77c81c1a.lean"
+      "Mathlib_MulZeroClass_01_Id_77c81c1a.lean",
+      "Mathlib_MulZeroClass_01_Id_cdc11b42.lean"
     ],
     "ExternalMath/Mathlib_RightDistribClass": [
       "Mathlib_RightDistribClass_01_Imp_0c654361.lean"
@@ -119,7 +149,10 @@
     "SelfAlgebra/OrganismWiringAlgebra": [
       "OrganismWiringAlgebra_01_Imp_367b6f5b.lean",
       "OrganismWiringAlgebra_02_Id_3ba39e03.lean",
-      "OrganismWiringAlgebra_03_Id_c04b1ca9.lean"
+      "OrganismWiringAlgebra_03_Id_c04b1ca9.lean",
+      "OrganismWiringAlgebra_02_Id_7e3fe380.lean",
+      "OrganismWiringAlgebra_03_Id_3ba39e03.lean",
+      "OrganismWiringAlgebra_04_Id_c04b1ca9.lean"
     ],
     "GeneralAlgebra/Rezk_completion": [
       "Rezk_completion_01_Dep_6e4d9a14.lean",
@@ -164,6 +197,41 @@
     "GeneralAlgebra/continuous_category": [
       "continuous_category_01_Imp_74fd4221.lean",
       "continuous_category_02_Imp_d4b83de1.lean"
+    ],
+    "ExternalMath/OAI_InversePair": [
+      "OAI_InversePair_01_Id_8e575c57.lean"
+    ],
+    "ExternalMath/OAI_NullSquare": [
+      "OAI_NullSquare_01_Imp_a372cc75.lean"
+    ],
+    "ExternalMath/Mathlib_Bialgebra": [
+      "Mathlib_Bialgebra_01_Imp_c34ce24f.lean"
+    ],
+    "ExternalMath/Mathlib_Category": [
+      "Mathlib_Category_01_Id_b44305fb.lean"
+    ],
+    "ExternalMath/Mathlib_Functor": [
+      "Mathlib_Functor_01_Id_c29dbaed.lean"
+    ],
+    "ExternalMath/Mathlib_LieModule": [
+      "Mathlib_LieModule_01_Id_a43707a2.lean"
+    ],
+    "ExternalMath/Mathlib_LieRing": [
+      "Mathlib_LieRing_01_Id_3cbe47c4.lean",
+      "Mathlib_LieRing_02_Id_2cb9489b.lean"
+    ],
+    "ExternalMath/Mathlib_LieRingModule": [
+      "Mathlib_LieRingModule_01_Id_6aff61a6.lean"
+    ],
+    "ExternalMath/FW_OAI_OrientedKernel": [
+      "FW_OAI_OrientedKernel_01_Id_9c5e1ef9.lean"
+    ],
+    "GeneralAlgebra/Dugger_s_theorem": [
+      "Dugger_s_theorem_01_Dep_e5288477.lean"
+    ],
+    "GeneralAlgebra/additive_functor": [
+      "additive_functor_01_Imp_4d5bc162.lean",
+      "additive_functor_02_Dep_4cdcfe66.lean"
     ]
   },
   "repository_id": "0a9480ea-8806-4927-ba05-f8e352af8cc4"

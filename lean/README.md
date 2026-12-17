@@ -4,9 +4,9 @@ Every `.lean` file in `lean/MathMem/` is **completely self-contained** (no Mathl
 
 ## Directory Layout (Priority Order)
 
-1. `MathMem/OpenProblems/` — 27 theorems across 8 Track A theories (subfactors, finite-depth commuting squares, overlap quivers, planar/reflection algebras).
-2. `MathMem/ExternalMath/` — 15 theorems across 9 theories deterministically ingested from `github.com/openai/math`, Paradigma Flywheel, and Mathlib4.
-3. `MathMem/SelfAlgebra/` — 3 theorems on `OrganismWiringAlgebra` (the equational wiring calculus governing MathMem's own neural rewrites).
+1. `MathMem/OpenProblems/` — 28 theorems across 8 Track A theories (subfactors, finite-depth commuting squares, overlap quivers, planar/reflection algebras).
+2. `MathMem/ExternalMath/` — 26 theorems across 18 theories deterministically ingested from `github.com/openai/math`, Paradigma Flywheel, and Mathlib4.
+3. `MathMem/SelfAlgebra/` — 4 theorems on `OrganismWiringAlgebra` (the equational wiring calculus governing MathMem's own neural rewrites).
 4. `MathMem/GeneralAlgebra/` — 40 top Pareto-nondominated theorems across 23 named algebraic & categorical theories.
 
 ## Verification

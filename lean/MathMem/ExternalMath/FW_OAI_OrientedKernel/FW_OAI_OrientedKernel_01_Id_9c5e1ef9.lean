@@ -1,0 +1,26 @@
+/-
+  MathMem Formal Archive — ExternalMath / FW_OAI_OrientedKernel
+  Theorem:      gat_FW_OAI_OrientedKernel_n8_0_10627
+  Properties:   multi-hop / helper
+  Operators:    kernelMean, one (2 distinct)
+  Proof depth:  11 inlined steps (7 direct, 1 lemma hop(s))
+  Verifier:     Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release) (standalone, complete kernel proof)
+  Source wave:  Wave 36
+-/
+axiom S_S : Type
+axiom op_kernelMean : (∀ (x0 : S_S), (∀ (x1 : S_S), (∀ (x2 : S_S), S_S)))
+axiom op_one : S_S
+axiom law_0 : (∀ (x0 : S_S), (∀ (x1 : S_S), (∀ (x2 : S_S), (@Eq S_S (op_kernelMean x0 x1 x2) op_one))))
+theorem gat_FW_OAI_OrientedKernel_n5_0_10219 : (∀ (x0 : S_S), (∀ (x1 : S_S), (∀ (x2 : S_S), (@Eq S_S (op_kernelMean op_one (op_kernelMean (op_kernelMean x0 x1 x2) x1 op_one) op_one) op_one)))) := (fun (x0 : S_S) => (fun (x1 : S_S) => (fun (x2 : S_S) => (law_0 op_one (op_kernelMean (op_kernelMean x0 x1 x2) x1 op_one) op_one))))
+theorem gat_FW_OAI_OrientedKernel_n8_0_7024 : (∀ (x0 : S_S), (∀ (x1 : S_S), (∀ (x2 : S_S), (@Eq S_S (op_kernelMean op_one (op_kernelMean (op_kernelMean op_one op_one op_one) op_one op_one) op_one) (op_kernelMean op_one op_one (op_kernelMean (op_kernelMean (op_kernelMean op_one op_one op_one) op_one op_one) op_one op_one)))))) := (fun (x0 : S_S) => (fun (x1 : S_S) => (fun (x2 : S_S) => (@Eq.trans S_S (op_kernelMean op_one (op_kernelMean (op_kernelMean op_one op_one op_one) op_one op_one) op_one) op_one (op_kernelMean op_one op_one (op_kernelMean (op_kernelMean (op_kernelMean op_one op_one op_one) op_one op_one) op_one op_one)) (gat_FW_OAI_OrientedKernel_n5_0_10219 op_one op_one op_one) (@Eq.symm S_S (op_kernelMean op_one op_one (op_kernelMean (op_kernelMean (op_kernelMean op_one op_one op_one) op_one op_one) op_one op_one)) op_one (law_0 op_one op_one (op_kernelMean (op_kernelMean (op_kernelMean op_one op_one op_one) op_one op_one) op_one op_one)))))))
+theorem gat_FW_OAI_OrientedKernel_n8_0_10372 : (∀ (x0 : S_S), (∀ (x1 : S_S), (∀ (x2 : S_S), (@Eq S_S op_one (op_kernelMean op_one op_one op_one))))) := (fun (x0 : S_S) => (fun (x1 : S_S) => (fun (x2 : S_S) => (@Eq.symm S_S (op_kernelMean op_one op_one op_one) op_one (law_0 op_one op_one op_one)))))
+theorem gat_FW_OAI_OrientedKernel_n4_1_10322 : (∀ (x0 : S_S), (∀ (x1 : S_S), (∀ (x2 : S_S), (@Eq S_S (op_kernelMean op_one op_one op_one) op_one)))) := (fun (x0 : S_S) => (fun (x1 : S_S) => (fun (x2 : S_S) => (law_0 op_one op_one op_one))))
+theorem gat_FW_OAI_OrientedKernel_n5_0_10269 : (∀ (x0 : S_S), (∀ (x1 : S_S), (∀ (x2 : S_S), (@Eq S_S (op_kernelMean (op_kernelMean op_one (op_kernelMean x0 x1 x2) op_one) op_one x2) op_one)))) := (fun (x0 : S_S) => (fun (x1 : S_S) => (fun (x2 : S_S) => (law_0 (op_kernelMean op_one (op_kernelMean x0 x1 x2) op_one) op_one x2))))
+theorem gat_FW_OAI_OrientedKernel_n3_0_10220 : (∀ (x0 : S_S), (∀ (x1 : S_S), (∀ (x2 : S_S), (@Eq S_S (op_kernelMean op_one op_one op_one) op_one)))) := (fun (x0 : S_S) => (fun (x1 : S_S) => (fun (x2 : S_S) => (law_0 op_one op_one op_one))))
+theorem gat_FW_OAI_OrientedKernel_n5_1_10220 : (∀ (x0 : S_S), (∀ (x1 : S_S), (∀ (x2 : S_S), (@Eq S_S (op_kernelMean (op_kernelMean x0 (op_kernelMean x0 op_one x2) x2) op_one x2) op_one)))) := (fun (x0 : S_S) => (fun (x1 : S_S) => (fun (x2 : S_S) => (law_0 (op_kernelMean x0 (op_kernelMean x0 op_one x2) x2) op_one x2))))
+theorem gat_FW_OAI_OrientedKernel_n8_2_10220 : (∀ (x0 : S_S), (∀ (x1 : S_S), (∀ (x2 : S_S), (@Eq S_S op_one (op_kernelMean op_one op_one (op_kernelMean op_one (op_kernelMean x0 x1 x2) op_one)))))) := (fun (x0 : S_S) => (fun (x1 : S_S) => (fun (x2 : S_S) => (@Eq.symm S_S (op_kernelMean op_one op_one (op_kernelMean op_one (op_kernelMean x0 x1 x2) op_one)) op_one (law_0 op_one op_one (op_kernelMean op_one (op_kernelMean x0 x1 x2) op_one))))))
+theorem gat_FW_OAI_OrientedKernel_n5_1_10219 : (∀ (x0 : S_S), (∀ (x1 : S_S), (∀ (x2 : S_S), (@Eq S_S (op_kernelMean x0 (op_kernelMean x0 op_one x2) x2) op_one)))) := (fun (x0 : S_S) => (fun (x1 : S_S) => (fun (x2 : S_S) => (law_0 x0 (op_kernelMean x0 op_one x2) x2))))
+theorem gat_FW_OAI_OrientedKernel_n8_0_10209 : (∀ (x0 : S_S), (∀ (x1 : S_S), (∀ (x2 : S_S), (@Eq S_S (op_kernelMean op_one (op_kernelMean x0 x1 x2) op_one) op_one)))) := (fun (x0 : S_S) => (fun (x1 : S_S) => (fun (x2 : S_S) => (law_0 op_one (op_kernelMean x0 x1 x2) op_one))))
+
+theorem gat_FW_OAI_OrientedKernel_n8_0_10627 : (∀ (x0 : S_S), (∀ (x1 : S_S), (∀ (x2 : S_S), (@Eq S_S (op_kernelMean op_one (op_kernelMean op_one (op_kernelMean op_one op_one op_one) op_one) op_one) (op_kernelMean op_one (op_kernelMean op_one op_one op_one) (op_kernelMean op_one op_one op_one)))))) :=
+  (fun (x0 : S_S) => (fun (x1 : S_S) => (fun (x2 : S_S) => (@Eq.trans S_S (op_kernelMean op_one (op_kernelMean op_one (op_kernelMean op_one op_one op_one) op_one) op_one) op_one (op_kernelMean op_one (op_kernelMean op_one op_one op_one) (op_kernelMean op_one op_one op_one)) (gat_FW_OAI_OrientedKernel_n8_0_10209 op_one (op_kernelMean op_one op_one op_one) op_one) (@Eq.symm S_S (op_kernelMean op_one (op_kernelMean op_one op_one op_one) (op_kernelMean op_one op_one op_one)) op_one (law_0 op_one (op_kernelMean op_one op_one op_one) (op_kernelMean op_one op_one op_one)))))))

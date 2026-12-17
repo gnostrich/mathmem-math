@@ -1,25 +1,25 @@
 {
-  "generated_utc": "2026-12-15T14:55:38.181372+00:00",
+  "generated_utc": "2026-12-17T03:16:46.210708+00:00",
   "lean_version": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
   "agda_version": "Agda version 2.6.3",
-  "total_exported_theorems": 85,
-  "total_agda_verified": 85,
-  "total_library_lemmas": 19087,
+  "total_exported_theorems": 98,
+  "total_agda_verified": 98,
+  "total_library_lemmas": 20521,
   "total_mapped_theories": 1267,
-  "wave": 33,
+  "wave": 36,
   "section_counts": {
-    "OpenProblems": 27,
-    "ExternalMath": 15,
-    "SelfAlgebra": 3,
+    "OpenProblems": 28,
+    "ExternalMath": 26,
+    "SelfAlgebra": 4,
     "GeneralAlgebra": 40
   },
   "scan_stats": {
-    "raw_files_scanned": 12844,
-    "skipped_no_theorem": 14,
+    "raw_files_scanned": 14222,
+    "skipped_no_theorem": 42,
     "skipped_sorry_or_banned": 0,
-    "skipped_trivial_nesting": 6909,
-    "skipped_axiom_echo": 280,
-    "skipped_low_op_diversity": 116
+    "skipped_trivial_nesting": 7614,
+    "skipped_axiom_echo": 336,
+    "skipped_low_op_diversity": 126
   },
   "theorems": [
     {
@@ -122,9 +122,34 @@
     {
       "section": "OpenProblems",
       "theory": "DepthObstruction",
+      "theorem": "gat_DepthObstruction_n8_1_10527",
+      "path": "lean/MathMem/OpenProblems/DepthObstruction/DepthObstruction_02_Dep_498d968d.lean",
+      "agda_path": "agda/MathMem/OpenProblems/DepthObstruction/DepthObstruction02Dep498d968d.agda",
+      "agda_verified": true,
+      "distinct_ops": 6,
+      "operators": [
+        "fin2",
+        "inc",
+        "s",
+        "t1",
+        "t2",
+        "tInt"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": true,
+      "hop_depth": 0,
+      "direct_steps": 7,
+      "inlined_steps": 7,
+      "logical_richness": 1,
+      "wave": 35,
+      "goal_lean": "(\u2200 (x0 : S_Depth), (\u2200 (x1 : (S_Rel x0)), (@Eq (S_Rel (op_s x0)) (op_inc x0 (op_fin2 x0 (op_t2 x0 (op_t1 x0 (op_t1 x0 (op_tInt x0 x1)))))) (op_inc x0 (op_fin2 x0 (op_t2 x0 (op_t1 x0 (op_tInt x0 x1))))))))"
+    },
+    {
+      "section": "OpenProblems",
+      "theory": "DepthObstruction",
       "theorem": "gat_DepthObstruction_n7_1_9811",
-      "path": "lean/MathMem/OpenProblems/DepthObstruction/DepthObstruction_02_Id_5d93dd89.lean",
-      "agda_path": "agda/MathMem/OpenProblems/DepthObstruction/DepthObstruction02Id5d93dd89.agda",
+      "path": "lean/MathMem/OpenProblems/DepthObstruction/DepthObstruction_03_Id_5d93dd89.lean",
+      "agda_path": "agda/MathMem/OpenProblems/DepthObstruction/DepthObstruction03Id5d93dd89.agda",
       "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
@@ -146,8 +171,8 @@
       "section": "OpenProblems",
       "theory": "DepthObstruction",
       "theorem": "gat_DepthObstruction_n3_1_9903",
-      "path": "lean/MathMem/OpenProblems/DepthObstruction/DepthObstruction_03_Id_0d281dce.lean",
-      "agda_path": "agda/MathMem/OpenProblems/DepthObstruction/DepthObstruction03Id0d281dce.agda",
+      "path": "lean/MathMem/OpenProblems/DepthObstruction/DepthObstruction_04_Id_0d281dce.lean",
+      "agda_path": "agda/MathMem/OpenProblems/DepthObstruction/DepthObstruction04Id0d281dce.agda",
       "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
@@ -578,9 +603,9 @@
     {
       "section": "OpenProblems",
       "theory": "ReflectionProjectionAlgebra",
-      "theorem": "gat_ReflectionProjectionAlgebra_imp4_2_9705",
-      "path": "lean/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra_01_Imp_4f3f5e4b.lean",
-      "agda_path": "agda/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra01Imp4f3f5e4b.agda",
+      "theorem": "gat_ReflectionProjectionAlgebra_imp8_2_10628",
+      "path": "lean/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra_01_Imp_c81bae6c.lean",
+      "agda_path": "agda/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra01ImpC81bae6c.agda",
       "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
@@ -590,11 +615,11 @@
       "is_implicational": true,
       "has_dependent_transport": false,
       "hop_depth": 1,
-      "direct_steps": 17,
-      "inlined_steps": 17,
+      "direct_steps": 29,
+      "inlined_steps": 29,
       "logical_richness": 2,
-      "wave": 27,
-      "goal_lean": "(\u2200 (x0 : S_Alg), (\u2200 (x1 : (@Eq S_Alg (op_star x0) (inv_ReflectionProjectionAlgebra_0 x0))), (\u2200 (x2 : S_Alg), (@Eq S_Alg (inv_ReflectionProjectionAlgebra_0 (op_star (op_mul x2 (inv_ReflectionProjectionAlgebra_0 (op_star x0))))) (inv_ReflectionProjectionAlgebra_0 (op_star (op_mul x2 (inv_ReflectionProjectionAlgebra_0 (inv_ReflectionProjectionAlgebra_0 x0)))))))))"
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_Alg), (\u2200 (x1 : (@Eq S_Alg (op_star (op_star x0)) (op_star x0))), (\u2200 (x2 : S_Alg), (\u2200 (x3 : S_Alg), (@Eq S_Alg (inv_ReflectionProjectionAlgebra_0 (op_star (op_mul x3 (inv_ReflectionProjectionAlgebra_0 (op_mul x2 (op_star x0)))))) (inv_ReflectionProjectionAlgebra_0 (op_mul (op_star (inv_ReflectionProjectionAlgebra_0 (op_mul x2 x0))) (op_star x3))))))))"
     },
     {
       "section": "OpenProblems",
@@ -624,24 +649,24 @@
     {
       "section": "OpenProblems",
       "theory": "ReflectionProjectionAlgebra",
-      "theorem": "gat_ReflectionProjectionAlgebra_n2_1_9403",
-      "path": "lean/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra_03_Id_70c3c883.lean",
-      "agda_path": "agda/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra03Id70c3c883.agda",
+      "theorem": "gat_ReflectionProjectionAlgebra_n8_1_10628",
+      "path": "lean/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra_03_Id_300f2f33.lean",
+      "agda_path": "agda/MathMem/OpenProblems/ReflectionProjectionAlgebra/ReflectionProjectionAlgebra03Id300f2f33.agda",
       "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
+        "inc",
         "mul",
-        "refl",
         "star"
       ],
       "is_implicational": false,
       "has_dependent_transport": false,
       "hop_depth": 2,
       "direct_steps": 6,
-      "inlined_steps": 6,
+      "inlined_steps": 11,
       "logical_richness": 1,
-      "wave": 24,
-      "goal_lean": "(\u2200 (x0 : S_Proj), (\u2200 (x1 : S_Alg), (\u2200 (x2 : S_Alg), (@Eq S_Alg (op_mul x2 (inv_ReflectionProjectionAlgebra_0 (op_star (op_mul x1 (op_refl x0))))) (op_mul x2 (inv_ReflectionProjectionAlgebra_0 (op_mul (op_star (op_star (op_refl x0))) (op_star x1))))))))"
+      "wave": 31,
+      "goal_lean": "(\u2200 (x0 : S_Proj), (@Eq S_Alg (inv_ReflectionProjectionAlgebra_0 (op_star (op_mul (op_inc x0) (op_inc x0)))) (inv_ReflectionProjectionAlgebra_0 (op_mul (op_star (op_inc x0)) (op_star (op_mul (op_inc x0) (op_inc x0)))))))"
     },
     {
       "section": "OpenProblems",
@@ -668,9 +693,32 @@
     {
       "section": "ExternalMath",
       "theory": "OAI_ConePicture_Data",
-      "theorem": "gat_OAI_ConePicture_Data_w25_0",
-      "path": "lean/MathMem/ExternalMath/OAI_ConePicture_Data/OAI_ConePicture_Data_01_Id_98e5a870.lean",
-      "agda_path": "agda/MathMem/ExternalMath/OAIConePictureData/OAIConePictureData01Id98e5a870.agda",
+      "theorem": "gat_OAI_ConePicture_Data_n6_1_10628",
+      "path": "lean/MathMem/ExternalMath/OAI_ConePicture_Data/OAI_ConePicture_Data_01_Id_9bc8cfad.lean",
+      "agda_path": "agda/MathMem/ExternalMath/OAIConePictureData/OAIConePictureData01Id9bc8cfad.agda",
+      "agda_verified": true,
+      "distinct_ops": 4,
+      "operators": [
+        "dart",
+        "inv",
+        "label",
+        "partner"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": false,
+      "hop_depth": 1,
+      "direct_steps": 2,
+      "inlined_steps": 11,
+      "logical_richness": 1,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_S), (@Eq S_S (op_inv (op_inv (op_partner (op_label (op_inv (op_label (op_dart (op_label (op_dart (op_partner x0)))))))))) (op_inv (op_inv (op_partner (op_label (op_inv (op_label (op_dart (op_inv (op_label (op_dart x0))))))))))))"
+    },
+    {
+      "section": "ExternalMath",
+      "theory": "OAI_ConePicture_Data",
+      "theorem": "gat_OAI_ConePicture_Data_n8_0_10628",
+      "path": "lean/MathMem/ExternalMath/OAI_ConePicture_Data/OAI_ConePicture_Data_02_Id_45ff1784.lean",
+      "agda_path": "agda/MathMem/ExternalMath/OAIConePictureData/OAIConePictureData02Id45ff1784.agda",
       "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
@@ -682,11 +730,32 @@
       "is_implicational": false,
       "has_dependent_transport": false,
       "hop_depth": 0,
-      "direct_steps": 5,
-      "inlined_steps": 5,
+      "direct_steps": 12,
+      "inlined_steps": 12,
       "logical_richness": 0,
-      "wave": 31,
-      "goal_lean": "(\u2200 (x0 : S_S), (@Eq S_S (op_inv (op_dart (op_partner (op_label (op_dart (op_partner x0)))))) (op_inv (op_dart (op_partner (op_inv (op_label (op_dart x0))))))))"
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_S), (@Eq S_S (op_inv (op_inv (op_partner (op_label (op_label (op_dart (op_partner (op_inv (op_label (op_dart x0)))))))))) (op_inv (op_inv (op_partner (op_label (op_label (op_dart (op_partner (op_label (op_dart (op_partner x0))))))))))))"
+    },
+    {
+      "section": "ExternalMath",
+      "theory": "OAI_InversePair",
+      "theorem": "gat_OAI_InversePair_n8_0_10628",
+      "path": "lean/MathMem/ExternalMath/OAI_InversePair/OAI_InversePair_01_Id_8e575c57.lean",
+      "agda_path": "agda/MathMem/ExternalMath/OAIInversePair/OAIInversePair01Id8e575c57.agda",
+      "agda_verified": true,
+      "distinct_ops": 2,
+      "operators": [
+        "mul",
+        "one"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": false,
+      "hop_depth": 0,
+      "direct_steps": 8,
+      "inlined_steps": 8,
+      "logical_richness": 0,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_S), (\u2200 (x1 : S_S), (\u2200 (x2 : S_S), (\u2200 (x3 : S_S), (\u2200 (x4 : S_S), (@Eq S_S (op_mul op_one op_one) (op_mul op_one (op_mul op_one (op_mul op_one op_one)))))))))"
     },
     {
       "section": "ExternalMath",
@@ -709,6 +778,30 @@
       "logical_richness": 0,
       "wave": 31,
       "goal_lean": "(\u2200 (x0 : S_S), (@Eq S_S (op_oddOp (op_oddOp op_zero)) (op_oddOp (op_oddOp (op_d x0)))))"
+    },
+    {
+      "section": "ExternalMath",
+      "theory": "OAI_NullSquare",
+      "theorem": "gat_OAI_NullSquare_n1_0_10627",
+      "path": "lean/MathMem/ExternalMath/OAI_NullSquare/OAI_NullSquare_01_Imp_a372cc75.lean",
+      "agda_path": "agda/MathMem/ExternalMath/OAINullSquare/OAINullSquare01ImpA372cc75.agda",
+      "agda_verified": true,
+      "distinct_ops": 5,
+      "operators": [
+        "N_d",
+        "neg",
+        "oddOp",
+        "squareHomotopy",
+        "sub"
+      ],
+      "is_implicational": true,
+      "has_dependent_transport": false,
+      "hop_depth": 0,
+      "direct_steps": 13,
+      "inlined_steps": 13,
+      "logical_richness": 1,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_S), (\u2200 (x1 : (@Eq S_S (op_neg x0) (op_oddOp x0))), (\u2200 (x2 : S_S), (\u2200 (x3 : S_S), (@Eq S_S (op_squareHomotopy (op_squareHomotopy (op_sub x3 (op_sub x2 (op_neg (op_oddOp (op_N_d x0))))))) (op_squareHomotopy (op_squareHomotopy (op_sub x3 (op_sub x2 (op_N_d (op_neg x0)))))))))))"
     },
     {
       "section": "ExternalMath",
@@ -780,6 +873,71 @@
       "logical_richness": 1,
       "wave": 24,
       "goal_lean": "(\u2200 (x0 : S_Set), (\u2200 (x1 : S_Set), (\u2200 (x2 : S_Set), (@Eq S_Set (op_intersection x2 (op_complement (op_union (op_union (op_intersection x1 x0) x0) op_empty_set))) (op_intersection x2 (op_complement (op_intersection x0 (op_union x1 x0))))))))"
+    },
+    {
+      "section": "ExternalMath",
+      "theory": "Mathlib_Bialgebra",
+      "theorem": "gat_Mathlib_Bialgebra_imp8_2_10627",
+      "path": "lean/MathMem/ExternalMath/Mathlib_Bialgebra/Mathlib_Bialgebra_01_Imp_c34ce24f.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibBialgebra/MathlibBialgebra01ImpC34ce24f.agda",
+      "agda_verified": true,
+      "distinct_ops": 2,
+      "operators": [
+        "comul",
+        "counit"
+      ],
+      "is_implicational": true,
+      "has_dependent_transport": false,
+      "hop_depth": 1,
+      "direct_steps": 25,
+      "inlined_steps": 25,
+      "logical_richness": 2,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_S), (\u2200 (x1 : (@Eq S_S (op_counit x0) x0)), (@Eq S_S (op_counit (inv_Mathlib_Bialgebra_0 (op_comul (inv_Mathlib_Bialgebra_0 (inv_Mathlib_Bialgebra_0 x0))))) (op_counit (inv_Mathlib_Bialgebra_0 (op_comul (inv_Mathlib_Bialgebra_0 (inv_Mathlib_Bialgebra_0 (op_counit x0)))))))))"
+    },
+    {
+      "section": "ExternalMath",
+      "theory": "Mathlib_Category",
+      "theorem": "gat_Mathlib_Category_n8_1_10627",
+      "path": "lean/MathMem/ExternalMath/Mathlib_Category/Mathlib_Category_01_Id_b44305fb.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibCategory/MathlibCategory01IdB44305fb.agda",
+      "agda_verified": true,
+      "distinct_ops": 2,
+      "operators": [
+        "comp",
+        "id"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": false,
+      "hop_depth": 0,
+      "direct_steps": 5,
+      "inlined_steps": 5,
+      "logical_richness": 0,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_S), (\u2200 (x1 : S_S), (@Eq S_S (op_id x1) (op_id (op_comp (op_id x1) x1)))))"
+    },
+    {
+      "section": "ExternalMath",
+      "theory": "Mathlib_Functor",
+      "theorem": "gat_Mathlib_Functor_n8_1_10628",
+      "path": "lean/MathMem/ExternalMath/Mathlib_Functor/Mathlib_Functor_01_Id_c29dbaed.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibFunctor/MathlibFunctor01IdC29dbaed.agda",
+      "agda_verified": true,
+      "distinct_ops": 4,
+      "operators": [
+        "comp",
+        "id",
+        "map",
+        "obj"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": false,
+      "hop_depth": 2,
+      "direct_steps": 6,
+      "inlined_steps": 21,
+      "logical_richness": 1,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_S), (\u2200 (x1 : S_S), (@Eq S_S (op_comp (op_map (op_id x1)) (op_id (op_obj (op_comp (op_map x0) (op_map x1))))) (op_comp (op_id (op_obj x1)) (op_map (op_id (op_comp (op_map x0) (op_map x1))))))))"
     },
     {
       "section": "ExternalMath",
@@ -953,10 +1111,96 @@
     },
     {
       "section": "ExternalMath",
+      "theory": "Mathlib_LieModule",
+      "theorem": "gat_Mathlib_LieModule_n8_0_10628",
+      "path": "lean/MathMem/ExternalMath/Mathlib_LieModule/Mathlib_LieModule_01_Id_a43707a2.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibLieModule/MathlibLieModule01IdA43707a2.agda",
+      "agda_verified": true,
+      "distinct_ops": 2,
+      "operators": [
+        "bracket",
+        "smul"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": false,
+      "hop_depth": 0,
+      "direct_steps": 15,
+      "inlined_steps": 15,
+      "logical_richness": 0,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_S), (\u2200 (x1 : S_S), (\u2200 (x2 : S_S), (\u2200 (x3 : S_S), (@Eq S_S (op_bracket (op_smul (op_bracket (op_smul x1 x0) x2) x0) (op_smul x3 x2)) (op_bracket (op_smul x3 (op_smul (op_smul x1 (op_bracket x0 x2)) x0)) x2))))))"
+    },
+    {
+      "section": "ExternalMath",
+      "theory": "Mathlib_LieRing",
+      "theorem": "gat_Mathlib_LieRing_n8_0_10627",
+      "path": "lean/MathMem/ExternalMath/Mathlib_LieRing/Mathlib_LieRing_01_Id_3cbe47c4.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibLieRing/MathlibLieRing01Id3cbe47c4.agda",
+      "agda_verified": true,
+      "distinct_ops": 3,
+      "operators": [
+        "add",
+        "bracket",
+        "zero"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": false,
+      "hop_depth": 1,
+      "direct_steps": 11,
+      "inlined_steps": 16,
+      "logical_richness": 1,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_S), (\u2200 (x1 : S_S), (\u2200 (x2 : S_S), (@Eq S_S (op_add (op_bracket x0 op_zero) (op_bracket (op_add (op_bracket x0 x2) (op_bracket x1 x2)) op_zero)) (op_bracket (op_add x0 (op_bracket (op_add x0 x1) x2)) op_zero)))))"
+    },
+    {
+      "section": "ExternalMath",
+      "theory": "Mathlib_LieRing",
+      "theorem": "gat_Mathlib_LieRing_n8_0_10628",
+      "path": "lean/MathMem/ExternalMath/Mathlib_LieRing/Mathlib_LieRing_02_Id_2cb9489b.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibLieRing/MathlibLieRing02Id2cb9489b.agda",
+      "agda_verified": true,
+      "distinct_ops": 3,
+      "operators": [
+        "add",
+        "bracket",
+        "zero"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": false,
+      "hop_depth": 0,
+      "direct_steps": 18,
+      "inlined_steps": 18,
+      "logical_richness": 0,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_S), (\u2200 (x1 : S_S), (\u2200 (x2 : S_S), (\u2200 (x3 : S_S), (\u2200 (x4 : S_S), (@Eq S_S (op_add (op_bracket x4 x3) (op_bracket x4 (op_add (op_bracket x0 x2) (op_bracket op_zero x2)))) (op_bracket x4 (op_add x3 (op_bracket (op_add x0 (op_bracket x2 x2)) x2)))))))))"
+    },
+    {
+      "section": "ExternalMath",
+      "theory": "Mathlib_LieRingModule",
+      "theorem": "gat_Mathlib_LieRingModule_n8_1_10627",
+      "path": "lean/MathMem/ExternalMath/Mathlib_LieRingModule/Mathlib_LieRingModule_01_Id_6aff61a6.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibLieRingModule/MathlibLieRingModule01Id6aff61a6.agda",
+      "agda_verified": true,
+      "distinct_ops": 2,
+      "operators": [
+        "add",
+        "bracket"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": false,
+      "hop_depth": 1,
+      "direct_steps": 6,
+      "inlined_steps": 16,
+      "logical_richness": 1,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_S), (\u2200 (x1 : S_S), (\u2200 (x2 : S_S), (@Eq S_S (op_bracket x0 (op_add (op_add (op_bracket x0 x2) (op_bracket x1 x2)) x2)) (op_add (op_bracket x0 (op_bracket (op_add x0 x1) x2)) (op_bracket x0 x2))))))"
+    },
+    {
+      "section": "ExternalMath",
       "theory": "Mathlib_MulZeroClass",
-      "theorem": "gat_Mathlib_MulZeroClass_w25_1",
-      "path": "lean/MathMem/ExternalMath/Mathlib_MulZeroClass/Mathlib_MulZeroClass_01_Id_77c81c1a.lean",
-      "agda_path": "agda/MathMem/ExternalMath/MathlibMulZeroClass/MathlibMulZeroClass01Id77c81c1a.agda",
+      "theorem": "gat_Mathlib_MulZeroClass_n8_1_10627",
+      "path": "lean/MathMem/ExternalMath/Mathlib_MulZeroClass/Mathlib_MulZeroClass_01_Id_cdc11b42.lean",
+      "agda_path": "agda/MathMem/ExternalMath/MathlibMulZeroClass/MathlibMulZeroClass01IdCdc11b42.agda",
       "agda_verified": true,
       "distinct_ops": 2,
       "operators": [
@@ -966,11 +1210,11 @@
       "is_implicational": false,
       "has_dependent_transport": false,
       "hop_depth": 0,
-      "direct_steps": 3,
-      "inlined_steps": 3,
+      "direct_steps": 5,
+      "inlined_steps": 5,
       "logical_richness": 0,
-      "wave": 25,
-      "goal_lean": "(\u2200 (x0 : S_S), (@Eq S_S op_zero (op_mul (op_mul op_zero (op_mul op_zero x0)) op_zero)))"
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_S), (\u2200 (x1 : S_S), (\u2200 (x2 : S_S), (@Eq S_S (op_mul x2 (op_mul op_zero op_zero)) (op_mul x2 op_zero)))))"
     },
     {
       "section": "ExternalMath",
@@ -992,6 +1236,27 @@
       "logical_richness": 2,
       "wave": 30,
       "goal_lean": "(\u2200 (x0 : S_S), (\u2200 (x1 : S_S), (\u2200 (x2 : (@Eq S_S (op_add x0 x1) (op_add x1 x0))), (\u2200 (x3 : S_S), (\u2200 (x4 : S_S), (\u2200 (x5 : S_S), (@Eq S_S (op_mul x5 (op_mul x4 (op_mul x3 (op_add x0 x1)))) (op_mul x5 (op_mul x4 (op_mul x3 (op_add x1 x0)))))))))))"
+    },
+    {
+      "section": "ExternalMath",
+      "theory": "FW_OAI_OrientedKernel",
+      "theorem": "gat_FW_OAI_OrientedKernel_n8_0_10627",
+      "path": "lean/MathMem/ExternalMath/FW_OAI_OrientedKernel/FW_OAI_OrientedKernel_01_Id_9c5e1ef9.lean",
+      "agda_path": "agda/MathMem/ExternalMath/FWOAIOrientedKernel/FWOAIOrientedKernel01Id9c5e1ef9.agda",
+      "agda_verified": true,
+      "distinct_ops": 2,
+      "operators": [
+        "kernelMean",
+        "one"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": false,
+      "hop_depth": 1,
+      "direct_steps": 7,
+      "inlined_steps": 11,
+      "logical_richness": 1,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_S), (\u2200 (x1 : S_S), (\u2200 (x2 : S_S), (@Eq S_S (op_kernelMean op_one (op_kernelMean op_one (op_kernelMean op_one op_one op_one) op_one) op_one) (op_kernelMean op_one (op_kernelMean op_one op_one op_one) (op_kernelMean op_one op_one op_one))))))"
     },
     {
       "section": "SelfAlgebra",
@@ -1018,9 +1283,32 @@
     {
       "section": "SelfAlgebra",
       "theory": "OrganismWiringAlgebra",
+      "theorem": "gat_OrganismWiringAlgebra_n8_0_10527",
+      "path": "lean/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra_02_Id_7e3fe380.lean",
+      "agda_path": "agda/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra02Id7e3fe380.agda",
+      "agda_verified": true,
+      "distinct_ops": 4,
+      "operators": [
+        "id",
+        "loop",
+        "par",
+        "seq"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": false,
+      "hop_depth": 1,
+      "direct_steps": 14,
+      "inlined_steps": 14,
+      "logical_richness": 1,
+      "wave": 35,
+      "goal_lean": "(\u2200 (x0 : S_Diag), (\u2200 (x1 : S_Diag), (\u2200 (x2 : S_Diag), (@Eq S_Diag (op_seq x2 (inv_OrganismWiringAlgebra_0 (op_par x0 (op_par (op_loop op_id) x2)))) (op_seq x2 (inv_OrganismWiringAlgebra_0 (op_seq (op_par (op_par x0 (op_loop (op_loop op_id))) x2) op_id)))))))"
+    },
+    {
+      "section": "SelfAlgebra",
+      "theory": "OrganismWiringAlgebra",
       "theorem": "gat_OrganismWiringAlgebra_n5_1_9808",
-      "path": "lean/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra_02_Id_3ba39e03.lean",
-      "agda_path": "agda/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra02Id3ba39e03.agda",
+      "path": "lean/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra_03_Id_3ba39e03.lean",
+      "agda_path": "agda/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra03Id3ba39e03.agda",
       "agda_verified": true,
       "distinct_ops": 3,
       "operators": [
@@ -1041,8 +1329,8 @@
       "section": "SelfAlgebra",
       "theory": "OrganismWiringAlgebra",
       "theorem": "gat_OrganismWiringAlgebra_n5_3_9807",
-      "path": "lean/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra_03_Id_c04b1ca9.lean",
-      "agda_path": "agda/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra03IdC04b1ca9.agda",
+      "path": "lean/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra_04_Id_c04b1ca9.lean",
+      "agda_path": "agda/MathMem/SelfAlgebra/OrganismWiringAlgebra/OrganismWiringAlgebra04IdC04b1ca9.agda",
       "agda_verified": true,
       "distinct_ops": 4,
       "operators": [
@@ -1280,6 +1568,29 @@
     },
     {
       "section": "GeneralAlgebra",
+      "theory": "Dugger_s_theorem",
+      "theorem": "gat_MathMem_Dugger_s_theorem_n1_0_10628",
+      "path": "lean/MathMem/GeneralAlgebra/Dugger_s_theorem/Dugger_s_theorem_01_Dep_e5288477.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/DuggerSTheorem/DuggerSTheorem01DepE5288477.agda",
+      "agda_verified": true,
+      "distinct_ops": 4,
+      "operators": [
+        "Lf",
+        "Lloc",
+        "yof",
+        "yoinv"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": true,
+      "hop_depth": 1,
+      "direct_steps": 4,
+      "inlined_steps": 10,
+      "logical_richness": 2,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_Ob), (\u2200 (x1 : S_Ob), (\u2200 (x2 : (S_Hom x0 x1)), (@Eq (S_Hom (op_Lloc x0) (op_Lloc x1)) (op_Lf x0 x1 x2) (op_Lf x0 x1 (op_yoinv x0 x1 (op_yof x0 x1 x2)))))))"
+    },
+    {
+      "section": "GeneralAlgebra",
       "theory": "locally_constant_sheaf",
       "theorem": "gat_MathMem_locally_constant_sheaf_n5_0_9607",
       "path": "lean/MathMem/GeneralAlgebra/locally_constant_sheaf/locally_constant_sheaf_01_Dep_24374a6a.lean",
@@ -1389,6 +1700,51 @@
       "logical_richness": 2,
       "wave": 24,
       "goal_lean": "(\u2200 (x0 : S_Ob), (\u2200 (x1 : S_Ob), (\u2200 (x2 : (@Eq S_Ob (op_prod x0 x1) (op_prod x1 x0))), (\u2200 (x3 : S_Ob), (\u2200 (x4 : S_Ob), (@Eq S_Ob (op_exp x4 (op_plus x3 (op_prod x1 x0))) (op_exp x4 (op_plus x3 (op_prod x0 x1)))))))))"
+    },
+    {
+      "section": "GeneralAlgebra",
+      "theory": "additive_functor",
+      "theorem": "gat_MathMem_additive_functor_n5_0_10627",
+      "path": "lean/MathMem/GeneralAlgebra/additive_functor/additive_functor_01_Imp_4d5bc162.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/AdditiveFunctor/AdditiveFunctor01Imp4d5bc162.agda",
+      "agda_verified": true,
+      "distinct_ops": 3,
+      "operators": [
+        "F",
+        "plus",
+        "plusB"
+      ],
+      "is_implicational": true,
+      "has_dependent_transport": false,
+      "hop_depth": 2,
+      "direct_steps": 9,
+      "inlined_steps": 22,
+      "logical_richness": 2,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_Ob), (\u2200 (x1 : S_Ob), (\u2200 (x2 : (@Eq S_Ob (op_plus x0 x1) (op_plus x1 x0))), (\u2200 (x3 : S_ObT), (\u2200 (x4 : S_ObT), (@Eq S_ObT (op_plusB x4 (op_plusB x3 (op_F (op_plus x0 x1)))) (op_plusB x4 (op_plusB x3 (op_F (op_plus x1 x0))))))))))"
+    },
+    {
+      "section": "GeneralAlgebra",
+      "theory": "additive_functor",
+      "theorem": "gat_MathMem_additive_functor_n1_1_9404",
+      "path": "lean/MathMem/GeneralAlgebra/additive_functor/additive_functor_02_Dep_4cdcfe66.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/AdditiveFunctor/AdditiveFunctor02Dep4cdcfe66.agda",
+      "agda_verified": true,
+      "distinct_ops": 4,
+      "operators": [
+        "F",
+        "Ff",
+        "compose",
+        "composeT"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": true,
+      "hop_depth": 0,
+      "direct_steps": 2,
+      "inlined_steps": 2,
+      "logical_richness": 1,
+      "wave": 24,
+      "goal_lean": "(\u2200 (x0 : S_Ob), (\u2200 (x1 : S_Ob), (\u2200 (x2 : S_Ob), (\u2200 (x3 : (S_Hom x0 x1)), (\u2200 (x4 : (S_Hom x1 x2)), (@Eq (S_HomT (op_F x0) (op_F x2)) (op_composeT (op_F x0) (op_F x1) (op_F x2) (op_Ff x0 x1 x3) (op_Ff x1 x2 x4)) (op_Ff x0 x2 (op_compose x0 x1 x2 x3 x4))))))))"
     },
     {
       "section": "GeneralAlgebra",
@@ -1548,23 +1904,24 @@
     {
       "section": "GeneralAlgebra",
       "theory": "braided_infinity_group",
-      "theorem": "gat_MathMem_braided_infinity_group_n3_1_9704",
-      "path": "lean/MathMem/GeneralAlgebra/braided_infinity_group/braided_infinity_group_02_Id_0f743780.lean",
-      "agda_path": "agda/MathMem/GeneralAlgebra/BraidedInfinityGroup/BraidedInfinityGroup02Id0f743780.agda",
+      "theorem": "gat_MathMem_braided_infinity_group_n8_0_10527",
+      "path": "lean/MathMem/GeneralAlgebra/braided_infinity_group/braided_infinity_group_02_Id_daf0556b.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/BraidedInfinityGroup/BraidedInfinityGroup02IdDaf0556b.agda",
       "agda_verified": true,
-      "distinct_ops": 2,
+      "distinct_ops": 3,
       "operators": [
         "e",
+        "inv",
         "mul"
       ],
       "is_implicational": false,
       "has_dependent_transport": false,
       "hop_depth": 2,
-      "direct_steps": 13,
-      "inlined_steps": 13,
+      "direct_steps": 17,
+      "inlined_steps": 31,
       "logical_richness": 1,
-      "wave": 27,
-      "goal_lean": "(\u2200 (x0 : S_M), (\u2200 (x1 : S_M), (\u2200 (x2 : S_M), (@Eq S_M (inv_MathMem_braided_infinity_group_0 (op_mul (op_mul x2 x1) (op_mul x0 op_e))) (inv_MathMem_braided_infinity_group_0 (op_mul x2 (op_mul x1 (op_mul (op_mul op_e x0) op_e))))))))"
+      "wave": 35,
+      "goal_lean": "(\u2200 (x0 : S_M), (@Eq S_M (op_inv (op_inv (op_mul (op_inv (op_mul x0 op_e)) (op_mul x0 op_e)))) (op_inv (op_mul (op_mul op_e (op_inv (op_mul op_e (op_mul (op_mul op_e op_e) op_e)))) op_e))))"
     },
     {
       "section": "GeneralAlgebra",
@@ -1591,25 +1948,71 @@
     {
       "section": "GeneralAlgebra",
       "theory": "nLab_propositions_as_types",
-      "theorem": "gat_nLab_propositions_as_types_n5_0_9607",
-      "path": "lean/MathMem/GeneralAlgebra/nLab_propositions_as_types/nLab_propositions_as_types_02_Id_b0114de8.lean",
-      "agda_path": "agda/MathMem/GeneralAlgebra/NLabPropositionsAsTypes/NLabPropositionsAsTypes02IdB0114de8.agda",
+      "theorem": "gat_nLab_propositions_as_types_n8_0_10627",
+      "path": "lean/MathMem/GeneralAlgebra/nLab_propositions_as_types/nLab_propositions_as_types_02_Id_78f3f8db.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/NLabPropositionsAsTypes/NLabPropositionsAsTypes02Id78f3f8db.agda",
       "agda_verified": true,
-      "distinct_ops": 4,
+      "distinct_ops": 5,
       "operators": [
         "false",
         "implies",
         "not",
-        "or"
+        "or",
+        "true"
       ],
       "is_implicational": false,
       "has_dependent_transport": false,
       "hop_depth": 1,
-      "direct_steps": 9,
-      "inlined_steps": 9,
+      "direct_steps": 6,
+      "inlined_steps": 6,
       "logical_richness": 1,
-      "wave": 27,
-      "goal_lean": "(\u2200 (x0 : S_Prop), (\u2200 (x1 : S_Prop), (\u2200 (x2 : S_Prop), (@Eq S_Prop (op_or x2 (inv_nLab_propositions_as_types_0 (op_not (op_or (op_implies x1 x1) op_false)))) (op_or x2 (inv_nLab_propositions_as_types_0 (op_not (op_or (op_implies x1 x1) (op_not (op_not op_false))))))))))"
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_Prop), (\u2200 (x1 : S_Prop), (\u2200 (x2 : S_Prop), (\u2200 (x3 : S_Prop), (\u2200 (x4 : S_Prop), (@Eq S_Prop (inv_nLab_propositions_as_types_0 (op_implies op_false (op_or op_true op_false))) (inv_nLab_propositions_as_types_0 (op_implies op_false (op_not (op_not op_true))))))))))"
+    },
+    {
+      "section": "GeneralAlgebra",
+      "theory": "idempotent_monoidal_fu",
+      "theorem": "gat_MathMem_idempotent_monoidal_fu_n1_1_10628",
+      "path": "lean/MathMem/GeneralAlgebra/idempotent_monoidal_fu/idempotent_monoidal_fu_01_Dep_521e9f87.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/IdempotentMonoidalFu/IdempotentMonoidalFu01Dep521e9f87.agda",
+      "agda_verified": true,
+      "distinct_ops": 3,
+      "operators": [
+        "compD",
+        "tD",
+        "tDf"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": true,
+      "hop_depth": 1,
+      "direct_steps": 11,
+      "inlined_steps": 25,
+      "logical_richness": 2,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_ObD), (\u2200 (x1 : S_ObD), (\u2200 (x2 : S_ObD), (\u2200 (x3 : S_ObD), (\u2200 (x4 : S_ObD), (\u2200 (x5 : S_ObD), (\u2200 (x6 : (S_HomD x0 x1)), (\u2200 (x7 : (S_HomD x1 x2)), (\u2200 (x8 : (S_HomD x3 x4)), (\u2200 (x9 : (S_HomD x4 x5)), (@Eq (S_HomD (op_tD x0 x3) (op_tD x2 x5)) (op_compD (op_tD x0 x3) (op_tD x1 x4) (op_tD x2 x5) (op_tDf x0 x1 x3 x4 x6 x8) (op_tDf x1 x2 x4 x5 x7 x9)) (op_tDf x0 x2 x3 x5 (op_compD x0 x1 x2 x6 x7) (op_compD x3 x4 x5 x8 x9)))))))))))))"
+    },
+    {
+      "section": "GeneralAlgebra",
+      "theory": "idempotent_monoidal_fu",
+      "theorem": "gat_MathMem_idempotent_monoidal_fu_n1_1_9302",
+      "path": "lean/MathMem/GeneralAlgebra/idempotent_monoidal_fu/idempotent_monoidal_fu_02_Dep_573557b7.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/IdempotentMonoidalFu/IdempotentMonoidalFu02Dep573557b7.agda",
+      "agda_verified": true,
+      "distinct_ops": 4,
+      "operators": [
+        "F",
+        "Ff",
+        "compC",
+        "compD"
+      ],
+      "is_implicational": false,
+      "has_dependent_transport": true,
+      "hop_depth": 0,
+      "direct_steps": 3,
+      "inlined_steps": 3,
+      "logical_richness": 1,
+      "wave": 23,
+      "goal_lean": "(\u2200 (x0 : S_ObC), (\u2200 (x1 : S_ObC), (\u2200 (x2 : S_ObC), (\u2200 (x3 : (S_HomC x0 x1)), (\u2200 (x4 : (S_HomC x1 x2)), (@Eq (S_HomD (op_F x0) (op_F x2)) (op_compD (op_F x0) (op_F x1) (op_F x2) (op_Ff x0 x1 x3) (op_Ff x1 x2 x4)) (op_Ff x0 x2 (op_compC x0 x1 x2 x3 x4))))))))"
     },
     {
       "section": "GeneralAlgebra",
@@ -1792,26 +2195,23 @@
     {
       "section": "GeneralAlgebra",
       "theory": "nLab_predicate",
-      "theorem": "gat_nLab_predicate_n2_0_9303",
-      "path": "lean/MathMem/GeneralAlgebra/nLab_predicate/nLab_predicate_02_Id_76ccb40f.lean",
-      "agda_path": "agda/MathMem/GeneralAlgebra/NLabPredicate/NLabPredicate02Id76ccb40f.agda",
+      "theorem": "gat_nLab_predicate_imp8_2_10627",
+      "path": "lean/MathMem/GeneralAlgebra/nLab_predicate/nLab_predicate_02_Imp_8e99405b.lean",
+      "agda_path": "agda/MathMem/GeneralAlgebra/NLabPredicate/NLabPredicate02Imp8e99405b.agda",
       "agda_verified": true,
-      "distinct_ops": 5,
+      "distinct_ops": 2,
       "operators": [
         "and",
-        "false",
-        "not",
-        "or",
-        "true"
+        "or"
       ],
-      "is_implicational": false,
+      "is_implicational": true,
       "has_dependent_transport": false,
-      "hop_depth": 2,
-      "direct_steps": 3,
-      "inlined_steps": 3,
-      "logical_richness": 1,
-      "wave": 23,
-      "goal_lean": "(\u2200 (x0 : S_Pred), (@Eq S_Pred (inv_nLab_predicate_0 (op_or op_false (op_and op_true (op_not (op_and op_true x0))))) (inv_nLab_predicate_0 (op_and op_true (op_or op_false (op_and op_true (op_not (op_and op_true x0))))))))"
+      "hop_depth": 1,
+      "direct_steps": 43,
+      "inlined_steps": 43,
+      "logical_richness": 2,
+      "wave": 36,
+      "goal_lean": "(\u2200 (x0 : S_Pred), (\u2200 (x1 : (@Eq S_Pred (inv_nLab_predicate_0 (inv_nLab_predicate_0 x0)) (inv_nLab_predicate_0 x0))), (\u2200 (x2 : S_Pred), (\u2200 (x3 : S_Pred), (\u2200 (x4 : S_Pred), (@Eq S_Pred (op_or x4 (op_and x3 (inv_nLab_predicate_0 (op_or x2 (inv_nLab_predicate_0 (inv_nLab_predicate_0 x0)))))) (op_or x4 (op_and x3 (inv_nLab_predicate_0 (op_or x2 (inv_nLab_predicate_0 (inv_nLab_predicate_0 (inv_nLab_predicate_0 x0)))))))))))))"
     },
     {
       "section": "GeneralAlgebra",
@@ -1860,126 +2260,6 @@
       "logical_richness": 1,
       "wave": 29,
       "goal_lean": "(@Eq (S_HD (op_fo op_unit) (op_fo op_unit)) (op_idD (op_fo op_unit)) (op_compD (op_fo op_unit) op_unitT (op_fo op_unit) op_zui op_zu))"
-    },
-    {
-      "section": "GeneralAlgebra",
-      "theory": "additive_functor",
-      "theorem": "gat_MathMem_additive_functor_n3_0_9404",
-      "path": "lean/MathMem/GeneralAlgebra/additive_functor/additive_functor_01_Imp_6da4c6a3.lean",
-      "agda_path": "agda/MathMem/GeneralAlgebra/AdditiveFunctor/AdditiveFunctor01Imp6da4c6a3.agda",
-      "agda_verified": true,
-      "distinct_ops": 3,
-      "operators": [
-        "F",
-        "plus",
-        "plusB"
-      ],
-      "is_implicational": true,
-      "has_dependent_transport": false,
-      "hop_depth": 1,
-      "direct_steps": 7,
-      "inlined_steps": 13,
-      "logical_richness": 2,
-      "wave": 24,
-      "goal_lean": "(\u2200 (x0 : S_Ob), (\u2200 (x1 : S_Ob), (\u2200 (x2 : (@Eq S_Ob (op_plus x0 x1) (op_plus x1 x0))), (\u2200 (x3 : S_ObT), (@Eq S_ObT (op_plusB x3 (op_F (op_plus x1 x0))) (op_plusB x3 (op_F (op_plus x0 x1))))))))"
-    },
-    {
-      "section": "GeneralAlgebra",
-      "theory": "additive_functor",
-      "theorem": "gat_MathMem_additive_functor_n1_1_9404",
-      "path": "lean/MathMem/GeneralAlgebra/additive_functor/additive_functor_02_Dep_4cdcfe66.lean",
-      "agda_path": "agda/MathMem/GeneralAlgebra/AdditiveFunctor/AdditiveFunctor02Dep4cdcfe66.agda",
-      "agda_verified": true,
-      "distinct_ops": 4,
-      "operators": [
-        "F",
-        "Ff",
-        "compose",
-        "composeT"
-      ],
-      "is_implicational": false,
-      "has_dependent_transport": true,
-      "hop_depth": 0,
-      "direct_steps": 2,
-      "inlined_steps": 2,
-      "logical_richness": 1,
-      "wave": 24,
-      "goal_lean": "(\u2200 (x0 : S_Ob), (\u2200 (x1 : S_Ob), (\u2200 (x2 : S_Ob), (\u2200 (x3 : (S_Hom x0 x1)), (\u2200 (x4 : (S_Hom x1 x2)), (@Eq (S_HomT (op_F x0) (op_F x2)) (op_composeT (op_F x0) (op_F x1) (op_F x2) (op_Ff x0 x1 x3) (op_Ff x1 x2 x4)) (op_Ff x0 x2 (op_compose x0 x1 x2 x3 x4))))))))"
-    },
-    {
-      "section": "GeneralAlgebra",
-      "theory": "category_of_presheaves",
-      "theorem": "gat_MathMem_category_of_presheaves_n4_0_9812",
-      "path": "lean/MathMem/GeneralAlgebra/category_of_presheaves/category_of_presheaves_01_Dep_b956472c.lean",
-      "agda_path": "agda/MathMem/GeneralAlgebra/CategoryOfPresheaves/CategoryOfPresheaves01DepB956472c.agda",
-      "agda_verified": true,
-      "distinct_ops": 3,
-      "operators": [
-        "y",
-        "yev",
-        "yinv"
-      ],
-      "is_implicational": false,
-      "has_dependent_transport": true,
-      "hop_depth": 1,
-      "direct_steps": 4,
-      "inlined_steps": 10,
-      "logical_richness": 2,
-      "wave": 29,
-      "goal_lean": "(\u2200 (x0 : S_Ob), (\u2200 (x1 : S_C0), (\u2200 (x2 : (S_El x0 x1)), (@Eq (S_Hom (op_y x1) x0) (op_yinv x0 x1 x2) (op_yinv x0 x1 (op_yev x0 x1 (op_yinv x0 x1 x2)))))))"
-    },
-    {
-      "section": "GeneralAlgebra",
-      "theory": "oplax_monoidal_functor",
-      "theorem": "gat_MathMem_oplax_monoidal_functor_n1_0_10269",
-      "path": "lean/MathMem/GeneralAlgebra/oplax_monoidal_functor/oplax_monoidal_functor_01_Imp_d0ae13bd.lean",
-      "agda_path": "agda/MathMem/GeneralAlgebra/OplaxMonoidalFunctor/OplaxMonoidalFunctor01ImpD0ae13bd.agda",
-      "agda_verified": true,
-      "distinct_ops": 2,
-      "operators": [
-        "F",
-        "tC"
-      ],
-      "is_implicational": true,
-      "has_dependent_transport": false,
-      "hop_depth": 3,
-      "direct_steps": 7,
-      "inlined_steps": 31,
-      "logical_richness": 2,
-      "wave": 32,
-      "goal_lean": "(\u2200 (x0 : S_C), (\u2200 (x1 : S_C), (\u2200 (x2 : (@Eq S_C (op_tC x0 x1) (op_tC x1 x0))), (\u2200 (x3 : S_C), (\u2200 (x4 : S_C), (@Eq S_D (op_F (op_tC x4 (op_tC x3 (op_tC x1 x0)))) (op_F (op_tC x4 (op_tC x3 (op_tC x0 x1))))))))))"
-    },
-    {
-      "section": "GeneralAlgebra",
-      "theory": "oplax_monoidal_functor",
-      "theorem": "gat_MathMem_oplax_monoidal_functor_n1_0_9606",
-      "path": "lean/MathMem/GeneralAlgebra/oplax_monoidal_functor/oplax_monoidal_functor_02_Dep_cc409203.lean",
-      "agda_path": "agda/MathMem/GeneralAlgebra/OplaxMonoidalFunctor/OplaxMonoidalFunctor02DepCc409203.agda",
-      "agda_verified": true,
-      "distinct_ops": 13,
-      "operators": [
-        "Delta",
-        "F",
-        "Ff",
-        "IC",
-        "ID",
-        "cD",
-        "eps",
-        "idD",
-        "rC",
-        "rD",
-        "tC",
-        "tD",
-        "tfD"
-      ],
-      "is_implicational": false,
-      "has_dependent_transport": true,
-      "hop_depth": 0,
-      "direct_steps": 2,
-      "inlined_steps": 2,
-      "logical_richness": 1,
-      "wave": 27,
-      "goal_lean": "(\u2200 (x0 : S_C), (@Eq (S_HD (op_F (op_tC x0 op_IC)) (op_F x0)) (op_Ff (op_tC x0 op_IC) x0 (op_rC x0)) (op_cD (op_F (op_tC x0 op_IC)) (op_tD (op_F x0) op_ID) (op_F x0) (op_cD (op_F (op_tC x0 op_IC)) (op_tD (op_F x0) (op_F op_IC)) (op_tD (op_F x0) op_ID) (op_Delta x0 op_IC) (op_tfD (op_F x0) (op_F x0) (op_F op_IC) op_ID (op_idD (op_F x0)) op_eps)) (op_rD (op_F x0)))))"
     }
   ]
 }

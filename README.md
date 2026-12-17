@@ -2,11 +2,11 @@
 
 This repository contains curated, machine-discovered formal theorems with **standalone Lean 4 (`0 sorry`)** and **Cubical Agda (`--cubical --safe`)** proofs produced by [MathMem](https://rohanb1995--mathmem-live-feed-web.us-east.modal.run/).
 
-Rather than dumping all 19,087 verified lemmas from MathMem's internal search library, this archive exports a high-signal, priority-ordered subset selected by a deterministic, parameter-free structural filter and independently re-checked with `Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)` and `Agda version 2.6.3`.
+Rather than dumping all 20,521 verified lemmas from MathMem's internal search library, this archive exports a high-signal, priority-ordered subset selected by a deterministic, parameter-free structural filter and independently re-checked with `Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)` and `Agda version 2.6.3`.
 
 ## Navigating the archive
 
-- See [`CONTENTS.md`](CONTENTS.md) for the complete index of all **85 verified `.lean` files** and **85 Cubical Agda (`--safe`) certificates** in priority order.
+- See [`CONTENTS.md`](CONTENTS.md) for the complete index of all **98 verified `.lean` files** and **98 Cubical Agda (`--safe`) certificates** in priority order.
 - See [`lean/README.md`](lean/README.md), [`agda/README.md`](agda/README.md), and [`lean/catalog.json`](lean/catalog.json) for standalone verification instructions and machine-readable metadata.
 - See [`history.md`](history.md) for release history across discovery waves.
 - Interactive proof DAG mirror on [Paradigma Flywheel](https://flywheel.paradigma.inc/node/b10635b7-50f4-4fb3-a25d-2592009be1fd).
@@ -16,11 +16,11 @@ Rather than dumping all 19,087 verified lemmas from MathMem's internal search li
 
 | Priority | Folder | Theories | Exported Proofs | Scope |
 | --- | --- | ---: | ---: | --- |
-| 1 | [`lean/MathMem/OpenProblems/`](lean/MathMem/OpenProblems) | 8 | 27 | Subfactors, finite-depth commuting squares, overlap quivers, planar & reflection algebras |
-| 2 | [`lean/MathMem/ExternalMath/`](lean/MathMem/ExternalMath) | 9 | 15 | Structures deterministically parsed from `github.com/openai/math`, Paradigma Flywheel, Mathlib4, and public intake |
-| 3 | [`lean/MathMem/SelfAlgebra/`](lean/MathMem/SelfAlgebra) | 1 | 3 | Equational wiring-diagram identities (`id`, `seq`, `par`, `loop`) governing organism rewrites |
+| 1 | [`lean/MathMem/OpenProblems/`](lean/MathMem/OpenProblems) | 8 | 28 | Subfactors, finite-depth commuting squares, overlap quivers, planar & reflection algebras |
+| 2 | [`lean/MathMem/ExternalMath/`](lean/MathMem/ExternalMath) | 18 | 26 | Structures deterministically parsed from `github.com/openai/math`, Paradigma Flywheel, Mathlib4, and public intake |
+| 3 | [`lean/MathMem/SelfAlgebra/`](lean/MathMem/SelfAlgebra) | 1 | 4 | Equational wiring-diagram identities (`id`, `seq`, `par`, `loop`) governing organism rewrites |
 | 4 | [`lean/MathMem/GeneralAlgebra/`](lean/MathMem/GeneralAlgebra) | 23 | 40 | Top Pareto-nondominated theorems across named algebraic & higher-categorical theories |
-| **Total** | **`lean/MathMem/` + `agda/MathMem/`** | **41** | **85 Lean / 85 Agda** | **100% standalone Lean 4 (`0 sorry`) + Cubical Agda (`--safe`)** |
+| **Total** | **`lean/MathMem/` + `agda/MathMem/`** | **50** | **98 Lean / 98 Agda** | **100% standalone Lean 4 (`0 sorry`) + Cubical Agda (`--safe`)** |
 
 ## Natural selection filter (zero magic weights)
 
